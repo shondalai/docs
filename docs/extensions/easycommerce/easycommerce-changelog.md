@@ -6,6 +6,14 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.5.2] - 2026-11-29
+
+### 🚀 Added
+- Added German language files
+
+### 🐛 Fixed
+- Used the store's selected currency throughout the storefront and admin
+
 ## [1.5.1] - 2026-11-25
 
 ### 🐛 Fixed
