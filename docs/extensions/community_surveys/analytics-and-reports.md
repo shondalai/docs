@@ -35,7 +35,7 @@ The default tab. Five KPI tiles + responses-over-time chart + per-question distr
 
 - **Responses** — total count, all time. Not filtered by the visible date range.
 - **Completion %** — share of responses in `complete` state.
-- **Median time** — average time-to-complete across all completed responses.
+- **Average completion time** is the arithmetic mean of the time respondents took to finish. The API returns this formatted average in the historical `median_time` field.
 - **NPS** — calculated when the survey has at least one NPS question. Composite when there are multiple.
 - **Drop-off %** — share of responses that started but didn't complete.
 

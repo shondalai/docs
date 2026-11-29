@@ -33,7 +33,7 @@ Workspace defaults that apply across the component.
 
 ## Privacy
 
-GDPR + data-minimisation controls.
+Enable the **Privacy - Community Surveys** plugin to include survey data linked to a Joomla account when processing personal data export and removal requests in Joomla.
 
 | Setting | Default | Purpose |
 |---|---|---|
