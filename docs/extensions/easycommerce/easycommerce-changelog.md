@@ -6,6 +6,16 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.5.3] - 2026-11-30
+
+### 🐛 Fixed
+- Clarified email notification and refund handling in both order cancellation dialogs
+- Aligned subscription status labels, filters and counts across admin and customer accounts
+- Showed return policies and invoice terms only when the merchant provides them
+- Used the configured shipping rate and removed the hard-coded free-shipping offer
+- Corrected the language strings shown on the frontend
+- Fixed localization issues and kept customer spending totals accurate after currency changes
+
 ## [1.5.2] - 2026-11-29
 
 ### 🚀 Added
