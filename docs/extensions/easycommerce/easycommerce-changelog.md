@@ -6,6 +6,25 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.5.4] - 2026-12-08
+
+### 🚀 Added
+- Displayed the actual message from payment processor errors
+
+### 🐛 Fixed
+- Resolved failure to initiate refunds with the automatic refund method
+- Fixed failed reconciliation of renewal orders for migrated subscriptions
+- Made PHP tests order-independent and updated guest purchase and catalog visibility tests
+- Clarified license activation results and removed unsupported permission options
+- Aligned payment and shipping settings with options that providers support
+- Corrected translated labels, item counts and copy confirmations
+- Showed actual product prices and billing periods and removed unsupported storefront claims
+- Distinguished queued renewal reminders from skipped notifications
+- Showed recorded payment dates, refund details and download limits in customer documents
+- Reported shipping margins accurately and flagged missing carrier costs
+- Showed clear payment and plan-change outcomes so customers know whether to pay again
+- Allowed searching orders by profile and billing emails
+
 ## [1.5.3] - 2026-11-30
 
 ### 🐛 Fixed
