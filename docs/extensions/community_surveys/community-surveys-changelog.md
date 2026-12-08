@@ -13,6 +13,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
+## [8.7.0] - 2026-12-08
+
+### 🚀 Added
+- Enabled respondents to listen to recordings while answering choice questions
+- Added multilingual email templates
+- Added display of each survey’s ID in the admin surveys list
+
+### 🐛 Fixed
+- Honored permissions that let survey owners publish, unpublish, or delete their own surveys
+- Cleaned up uploads and retry records when responses were deleted individually or in bulk
+- Removed saved answers and uploads from skipped questions when a survey is submitted
+- Stopped mandatory matching question options from accepting empty values
+- Labeled completion metrics accurately in analytics and PDF reports
+- Clarified how AI follow-up attempts and credits are counted
+- Explained cross-tab scan limits and why some comparisons yielded no results
+- Corrected the webhook and Google Sheets setup descriptions
+- Clarified which personal details anonymous surveys retain
+- Used English fallback text when an administrator language pack is incomplete
+- Translated dashboard activity as complete sentences, including anonymous responses
+- Replaced inactive privacy switches with guidance on Joomla’s export and removal requests
+- Labeled average completion time correctly in analytics, PDFs, and documentation
+- Scrolled to the top of the survey after Start, Next, or Back
+
 ## [8.6.5] - 2026-11-28
 
 ### 🚀 Added
