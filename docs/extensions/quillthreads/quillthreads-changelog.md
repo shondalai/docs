@@ -9,6 +9,22 @@ sidebar_position: 17
 
 Release notes for QuillThreads. The newest version is always at the top. You can update from within Joomla at **System → Update → Extensions** whenever a new release appears.
 
+## [1.2.0] - 2026-12-08
+
+### 🚀 Added
+- Added current-language filtering to the Latest Comments module
+- Added article-language filters across the admin views and exports
+
+### 🐛 Fixed
+- Allowed subscription confirmation retries and reported email failures
+- Validated required privacy consent before accepting guest comments
+- Enforced guest posting limits across all IP storage settings
+- Used Joomla plural rules for summary counts
+- Clarified dashboard report counts and sorting labels
+- Corrected moderation, AI usage and licensing guidance
+- Updated Smart Search after language/access changes, moderation, deletion and anonymization
+- Fixed filtered counts, pagination and export consistency
+
 ## [1.1.4] - 2026-10-24
 
 ### 🚀 Added
