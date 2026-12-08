@@ -13,6 +13,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2.2.2] - 2026-12-08
+
+### 🐛 Fixed
+- Kept previously earned points spendable when expiry is enabled
+- Protected points reserved for rewards from expiry
+- Secured badge verification links and retired previously exposed signing keys
+- Described simulator limits and member selection accurately
+- Clarified how disabling expiry affects existing points
+- Distinguished currency transactions, badge awards, and privacy erasure
+- Clarified trust thresholds and when events receive awards
+- Clarified when points expire and when refunds are available
+
 ## [2.2.1] - 2026-10-27
 
 ### 🚀 Added
