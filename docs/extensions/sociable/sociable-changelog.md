@@ -14,6 +14,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [3.4.0] - 2026-12-08
+
+### 🚀 Added
+- Extended language filtering to groups, events, search, and modules
+
+### 🐛 Fixed
+- Recorded group join activity and awarded eligible rewards once on membership approval
+- Prevented event overbooking across RSVPs and invitations, allowing attendees to edit notes
+- Showed the correct members on each page of search results
+- Respected profile privacy in member search and the Members module
+- Clarified moderation, digest, and quiet-member settings
+- Enforced profile and content visibility in AI member matching
+- Labeled page-level login streak averages and localized day counts
+- Separated post title and action translations and clarified deletion confirmations
+- Distinguished pending group requests from approved memberships
+- Fixed localization in notifications, events, and profiles and clarified AI matching opt-in
+- Gave dedicated menu aliases precedence without changing existing ones
+- Made registered menu aliases work for authorized visitors
+
 ## [3.3.4] - 2026-10-28
 
 ### 🚀 Added
