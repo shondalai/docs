@@ -20,6 +20,31 @@ Each release lists changes under one or more of the following sections:
 - **Fixed** — bug fixes.
 - **Security** — fixes for security vulnerabilities.
 
+## [7.4.0] - 2026-12-08
+
+### 🚀 Added
+- Used draft subjects and bodies consistently in email previews and tests
+- Improved translation previews, completeness feedback, and final-message support
+- Used the shondalai email queue service to send emails
+- Enhanced dashboard user experience
+
+### 🐛 Fixed
+- Cleared poll attachments when the API received an empty resource list
+- Preserved poll settings and the existing URL when only the title changed
+- Kept vote totals accurate when multiple voters submitted at the same time
+- Saved ballots and vote totals together so failed replacements preserved the original vote
+- Corrected character-limit messages and email header guidance in English and German
+- Enforced the AI screening limit and clarified how clustering selects and groups answers
+- Clarified how editing options, voting restrictions, and proxy permissions affect polls
+- Corrected vote-share labels and showed ties in poll results
+- Calculated audience and poll totals from all recorded votes and polls
+- Added missing German translations and checked bundled catalogues
+- Fixed multilingual filtering, counts, pagination, and module content
+- Kept saved translations manageable when AI was unavailable
+- Prevented AI translations from overwriting newer edits
+- Preserved existing poll settings during partial updates
+- Removed legacy events from privacy plugin
+
 ## [7.3.2] - 2026-10-09
 
 ### 🐛 Fixed
