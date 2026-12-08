@@ -13,6 +13,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
+## [7.1.5] - 2026-12-08
+
+### 🚀 Added
+- Added OSMap sitemap plugin
+- Added answer preview sharing on activity streams
+
+### 🐛 Fixed
+- Paid bounty awards and refunds in the original points system for the exact amount owed
+- Kept acceptance status and reputation accurate when an answer was trashed
+- Prevented simultaneous vote changes from counting twice or awarding extra reputation
+- Hid restricted questions from feeds, modules, and question counts
+- Clarified the source requirement for AI answer drafts
+- Made the feed question count work for singular and plural totals
+- Corrected signs on weekly reputation changes
+- Corrected comment count wording and removed the duplicate Search translation
+
 ## [7.1.4] - 2026-11-29
 
 ### 🚀 Added
