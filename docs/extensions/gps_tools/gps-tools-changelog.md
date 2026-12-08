@@ -18,6 +18,52 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## Version 7.x (Joomla 5/6)
 
+## [7.8.0] - 2026-12-08
+
+### 🚀 Added
+- Added track IDs to the admin tracks list with search support
+- Moved track, category and photo counts to the top of the admin dashboard
+- Added dashboard track map filters by category, name or ID with a selectable track count
+- Added route direction arrows alongside kilometre markers
+- Added the ability to read recent GPS Tools logs from the Joomla administrator
+- Added direct numbered positioning for categories, activities and waypoint types
+- Added bulk publish, unpublish and trash for categories, activities and waypoint types
+- Added bulk change of activity, difficulty and publication status for selected tracks
+- Added a separate setting for the waypoint list below the map
+- Rearranged settings for better organization
+- Added an enhanced admin dashboard with a tracks map
+- Added the ability for admins to create and edit categories in GPS Tools
+- Added header accent color plus options to show or hide the description heading and point count
+- Gave elevation charts full page width and placed download options directly below
+- Simplified public track pages with key statistics up front and more details on demand
+- Grouped search, filters and sorting while keeping selected tracks when switching views
+- Made tracks easier to compare with aligned statistics, lighter text and uncropped route previews
+- Added full-width List and Gallery views that remember each admin's preference
+- Improved dashboard layout for compact views
+- Showed the map marker while hovering over the elevation chart
+
+### 🐛 Fixed
+- Kept Joomla menu links clickable above track maps
+- Removed duplicate icons from license dialog buttons
+- Showed each page number once when browsing tracks
+- Showed the recorded GPX direction clearly in the track editor
+- Kept track pages and the dashboard working when Developer Mode was enabled
+- Gave long activity names more room in the admin Tracks toolbar
+- Made track cards easier to distinguish and brought titles closer to their maps
+- Removed duplicate "Use Global" choices from category menu settings
+- Matched track download buttons to the selected accent color
+- Respected inherited category permissions and showed downloads only to eligible visitors
+- Migrated user ratings from legacy versions
+- Showed the full recorded track point count even when the chart displayed a reduced sample
+- Returned admins to Joomla sign-in when their session expired
+- Removed unused rating, comment and report tasks and updated the API examples
+- Rechecked edited comments and prevented stale approvals
+- Respected map point limits and reported when a route was simplified
+- Kept track text readable and edited track links working
+- Preserved publication settings and notes on the first track save
+- Added missing translation strings
+- Loaded the tracks map correctly when using Google Maps
+
 ## [7.7.2] - 2026-11-28
 
 ### 🐛 Fixed
