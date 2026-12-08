@@ -12,6 +12,22 @@ All notable changes to Community Quiz will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.4.0] - 2026-12-08
+
+### 🚀 Added
+- Added audio conversion for new ARI Quiz imports and a repair tool for migrated questions
+
+### 🐛 Fixed
+- Kept long answers and media URLs from overlapping fields in Question Studio on desktop and mobile
+- Made Add question open the question picker and let authors click or drag Audio and Video questions into a set
+- Let learners play audio in answer choices without leaving the quiz or selecting an answer
+- Restored missing quiz description field on dashboard
+- Showed permanent delete quiz button that was hidden
+- Showed delete question and section buttons that were hidden under advanced setting
+- Let learners see quiz and course notices in their chosen language
+- Counted study time only for lessons available to the learner in their course version
+- Fixed CSP violations on quiz pages, certificate verification, and modules
+
 ## [8.3.3] - 2026-10-22
 
 ### 🚀 Added
