@@ -40,7 +40,7 @@ Automatically sync survey responses to Google Sheets spreadsheets. Each response
 
 ### Webhook
 
-Send survey responses to any URL endpoint via HTTP POST/PUT requests. Perfect for integrating with:
+Send selected survey events to a public webhook URL.
 
 - **Zapier** - Connect to 5000+ apps
 - **Make (Integromat)** - Visual automation workflows
@@ -49,7 +49,7 @@ Send survey responses to any URL endpoint via HTTP POST/PUT requests. Perfect fo
 - **CRM systems** - Salesforce, HubSpot, etc.
 
 **Features:**
-- POST or PUT HTTP methods
+- POST, PUT or PATCH requests
 - JSON or Form Data content types
 - Multiple authentication options (Basic, Bearer, Custom Header)
 - Custom headers support
@@ -114,14 +114,14 @@ When the first response is synced, Community Surveys automatically creates a hea
 
 ## Configuring Webhook Integration
 
-Webhooks send HTTP requests to your specified URL whenever a response is submitted.
+Webhooks send data to the configured URL when a selected event occurs.
 
 ### Configuration Options
 
 | Option | Description | Required | Default |
 |--------|-------------|----------|---------|
 | **Webhook URL** | The destination URL for the HTTP request | Yes | - |
-| **HTTP Method** | POST or PUT | No | POST |
+| **HTTP Method** | POST, PUT or PATCH | No | POST |
 | **Content Type** | JSON or Form Data | No | JSON |
 | **Auth Type** | None, Basic Auth, Bearer Token, or Custom Header | No | None |
 | **Auth Value** | Credentials for authentication | No | - |

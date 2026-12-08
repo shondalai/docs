@@ -75,7 +75,7 @@ Take the survey yourself (in a private browser window so you're not seen as the 
 
 Pick your survey from the picker in the top-left. You'll see:
 
-- **Overview** shows total responses, completion rate, NPS, average completion time, drop-off and a chart of responses over time.
+- **Overview** shows the total number of responses, the percentages of complete and incomplete responses, NPS, average completion time and a chart of responses over time.
 - **By question** — per-question distribution charts; for free-text questions, the actual answers.
 - **Segments** — completion status / duration breakdowns.
 - **Cross-tab** — pick two questions, see how respondents combined them.

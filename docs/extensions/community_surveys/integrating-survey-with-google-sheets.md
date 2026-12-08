@@ -92,7 +92,7 @@ Back in the setup panel:
 
 Click **Save changes** at the top of the Settings page. The setup panel's status badge flips from "Not configured" to **Configured**.
 
-You're done with the one-time setup. Every Google Sheets integration after this point uses the credentials you just saved.
+Joomla stores the OAuth client ID and secret for this site. It sends them to Google when a Google Sheets connection is authorized and when it refreshes an access token.
 
 ---
 

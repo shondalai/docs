@@ -177,7 +177,7 @@ The wizard renders entirely from the adapter's declared config schema — you'll
 See:
 - [Integrations overview](./integrations-overview.md) — concepts: adapters, events, retries, logs.
 - [Google Sheets integration](./integrating-survey-with-google-sheets.md) — OAuth setup + per-survey config.
-- [Webhook integration](./integration-webhook.md) — universal HTTP POST.
+- [Webhook integration](./integration-webhook.md) — send selected events using POST, PUT or PATCH.
 - [Slack integration](./integration-slack.md) — channel notifications.
 - [AcyMailing integration](./integration-acymailing.md) — add respondents to mailing lists.
 

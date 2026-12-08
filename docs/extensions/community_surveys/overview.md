@@ -9,7 +9,7 @@ sidebar_position: 0
 
 A complete survey platform for Joomla. Build surveys with 30+ question types, distribute them by link or email campaign, collect responses, and analyse the results — all from a single admin workspace inside your Joomla install.
 
-Community Surveys 8 is a ground-up rebuild of the legacy 7.x branch. The admin runs as a single-page application inside Joomla's `administrator` area; survey responses still live in your own database, your branding stays consistent, and nothing leaves your site unless you wire up an integration that says otherwise.
+Community Surveys 8 runs in Joomla’s `administrator` area and stores survey responses in your database. Integrations are configured in Joomla and can send survey data to connected services.
 
 ## What you can do with it
 

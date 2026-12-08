@@ -77,7 +77,7 @@ Check these settings:
 5. Click **Save & Close**
 
 :::note Anonymous vs Guest
-Guest users can take surveys, but their responses won't be linked to a user account. For truly anonymous surveys, also enable the **Anonymous Survey** option when creating the survey.
+Guests can respond without a Joomla account. Enable **Anonymous Survey** to omit the account ID and IP address from the response record for all respondents. Any personal details they enter in their answers are still saved.
 :::
 
 ### How do I set up permissions correctly?

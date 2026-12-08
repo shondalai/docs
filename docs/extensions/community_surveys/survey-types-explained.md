@@ -9,7 +9,7 @@ Each survey is classified as either Anonymous or Non-anonymous. You can choose t
 
 ## Anonymous Survey
 
-An anonymous survey is used to get feedback from the users allowing them to give prompt feedback anonymously. No user-identifiable data will be recorded for the responses they will provide including usernames, IP addresses, etc.
+In an anonymous survey, the response record omits the respondent’s Joomla account ID and IP address. The survey still saves the answers people give, including names, email addresses and identifying details in free text.
 
 ## Onymous Survey
 

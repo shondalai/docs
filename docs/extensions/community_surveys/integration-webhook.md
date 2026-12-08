@@ -7,7 +7,7 @@ sidebar_position: 81
 
 # Webhook Integration
 
-POST survey events to any HTTP endpoint. The universal connector — pair with Zapier, Make.com, n8n, your own backend, or any service that accepts webhooks.
+Send survey events to a public webhook URL, such as a Zapier, Make.com or n8n workflow, or your own application.
 
 For framework concepts (events, retries, logs), see [Integrations Overview](./integrations-overview.md).
 
@@ -15,7 +15,7 @@ For framework concepts (events, retries, logs), see [Integrations Overview](./in
 
 ## What it does
 
-For each event you subscribe to, the adapter POSTs a JSON payload to your URL. Optional HMAC signing lets you verify the request came from Community Surveys.
+For each event you select, Community Surveys sends the event data to your URL using POST, PUT or PATCH. The default is a JSON body sent by POST. Optional HMAC signing lets the receiver verify the request came from Community Surveys.
 
 The webhook adapter is the **reference implementation** of the integration framework — every other adapter follows the same template.
 
@@ -31,7 +31,7 @@ The webhook adapter is the **reference implementation** of the integration frame
 
 - **Survey** — which survey's events to forward.
 - **Internal name** — e.g. "Zapier — new responses to Slack".
-- **Destination URL** — the receiver. Must be HTTPS (HTTP works in dev but is rejected by most webhook hosts).
+- **Destination URL** — the public HTTP or HTTPS URL that receives the event data.
 - **HTTP method** — POST (default), PUT, or PATCH.
 - **Content type** — `application/json` (recommended) or `application/x-www-form-urlencoded` (for legacy receivers).
 - **Send on** — multi-select which events to forward. Default: `response.completed` only.
@@ -203,7 +203,7 @@ Skip the signing secret. The adapter doesn't sign. Your endpoint accepts anythin
 
 ## Sync timing
 
-The webhook adapter runs **synchronously** by default — the survey-submission request waits for the webhook POST to return. For fast endpoints (under 1 second), that's fine. For slow ones, the respondent sees a slight delay.
+The webhook adapter runs **synchronously** by default. The survey submission waits for the webhook request to finish, so a slow endpoint can delay the confirmation shown to the respondent.
 
 If your endpoint takes more than 5 seconds, prefer async dispatch (set the **Async** toggle in the config). The framework queues the event; a scheduled task delivers it. Requires the Drain Integration Retry Queue task to be installed.
 
