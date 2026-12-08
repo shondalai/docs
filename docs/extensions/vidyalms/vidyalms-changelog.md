@@ -8,6 +8,39 @@ title: Changelog
 
 All notable changes to VidyaLMS are recorded here. This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-08
+
+### Added
+
+- Improved the SCORM editor with clearer upload controls and completion settings
+- Added attempt limits, save retries and instructor access to attempt history
+- Saved bookmarks and progress so learners can leave and resume
+- Recorded scores, completion, pass/fail results, interactions and time for each attempt
+- Added a built-in Pro player using iSpring’s SCORM 2004 interface on Joomla and WordPress
+- Added SCORM 2004 ZIP uploads with package validation and private storage
+- Added multilingual course settings and Joomla language associations
+- Standardized common features across shondalai products
+- Added branding editor with live previews, presets and template integration
+- Refactored language loading in installer scripts for better reliability
+
+### Fixed
+
+- Allowed authors to save quizzes with default review settings
+- Prevented the same seat transfer from moving seats twice
+- Applied digest batch limits per recipient and channel so one backlog cannot fill a batch
+- Retried interrupted digests without sending duplicate emails
+- Marked report exports as failed when the file cannot be saved
+- Detected custom Chrome installations and included files VidyaLMS Pro needs for PDF exports
+- Clarified template-key search and added tests for translated course and learner summaries
+- Aligned AI item-statistic labels with the measures they report
+- Gave each seat-return policy a distinct label and explained when a seat can be returned
+- Clarified negative marking and corrected the guess-neutral penalty warning
+- Fixed plural forms and clarified translations across VidyaLMS Free and Pro
+- Fixed and checked uploads, import previews and secure downloads
+- Restored private storage on both local sites while preserving existing files
+- Fixed importer loading for Free and Pro installations
+- Fixed missing titles and descriptions for Achievements, My AI activity, Your organisations
+
 ## [1.0.1] - 2026-10-10
 
 Security and privacy release with smaller packages. It carries the fixes from the 5 October remediation, moves PDF rendering to VidyaLMS Pro on Joomla and WordPress, and publishes the free source at https://github.com/shondalai/vidyalms-free.
