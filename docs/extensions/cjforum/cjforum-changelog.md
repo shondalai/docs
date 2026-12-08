@@ -12,6 +12,30 @@ All notable changes to CjForum will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.7.0] - 2026-12-08
+
+### 🚀 Added
+- Added a searchable member directory
+- Added manual rank assignment for users
+- Added a permission for using about text
+
+### 🐛 Fixed
+- Fixed opening the selected reply on the correct topic page from My replies
+- Fixed returning authors to a visible forum page when their topic is held for review
+- Fixed identifying external links in topics and replies while allowing internal links
+- Fixed link review in new topics, including links after the Read More break
+- Fixed user info popup alignment
+- Showed the current rank name and icon in member pop-ups across all forum templates
+- Showed avatar size limit, fixed plural counts, and stated Veteran as at least 365 days
+- Explained AI screening hold verdicts, review threshold, and moderator email timing
+- Renamed Edit Own State permission and explained its control of own content publication
+- Displayed "Reply in topic: Topic title" across all five templates and in no-JavaScript results
+- Added a Pulse setting to show or hide "Pick your corner" on the forum home page
+- Fixed missing and incorrect translations in dashboard, forms, emails, and activity feed
+- Fixed global search box not auto-updating results
+- Fixed deleted authors still referenced in forum posts
+- Respected public display names in Joomla Smart Search and CjForum results and suggestions
+
 ## [6.6.3] - 2026-11-28
 
 ### 🐛 Fixed
