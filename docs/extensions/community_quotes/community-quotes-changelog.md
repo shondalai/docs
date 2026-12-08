@@ -15,6 +15,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [6.2.5] - 2026-12-08
+
+### 🚀 Added
+- Added JSiteMap plugin extraction and installation from the JSiteMap plugin import
+
+### 🐛 Fixed
+- Translated digest and moderation email footers into the recipient's language
+- Limited play counting to quotes visitors can access and play
+- Checked the quote language when retrying a submission
+
 ## [6.2.4] - 2026-10-28
 
 ### 🚀 Added
