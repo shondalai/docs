@@ -7,7 +7,7 @@ sidebar_position: 50
 
 # Email Templates
 
-Every transactional email Community Surveys sends — invitations, reminders, response receipts, survey-published notices — runs through a customisable template. The Email Templates page is where you edit them.
+Use **Email templates** to edit invitations, reminders, response receipts, and the built-in notification to the survey author. To send a notification to selected recipients for one survey, open **Integrations**. [Configure survey email notifications](./survey-email-notifications.md)
 
 Open via **Email Templates** in the left rail.
 
@@ -33,7 +33,7 @@ Templates ship with sensible defaults; you can rewrite any of them.
 |---|---|---|
 | `invitation_send` | Campaign creates a new invitation | The contact being invited |
 | `invitation_reminder` | "Send reminder" fires (manual or scheduled) | Recipients who haven't started |
-| `response_thankyou` | A response is submitted (complete or partial) | The respondent (if email known) |
+| `response_thankyou` | A respondent completes a survey and the template is enabled | The respondent (if email known) |
 | `response_notify_author` | A response is submitted | The survey's owner |
 | `survey_new_admin` | A survey is published for the first time | Site admin from Settings |
 | `survey_published_user` | A survey transitions to Live | The survey's owner |

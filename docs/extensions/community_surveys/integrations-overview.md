@@ -12,6 +12,7 @@ Pipe survey events into the rest of your stack. Built-in adapters for Webhook, S
 This page covers the framework concepts shared by every integration. For per-adapter setup, see:
 
 - [Webhook integration](./integration-webhook.md)
+- [Email notifications](./survey-email-notifications.md)
 - [Slack integration](./integration-slack.md)
 - [Google Sheets integration](./integrating-survey-with-google-sheets.md)
 - [AcyMailing integration](./integration-acymailing.md)
