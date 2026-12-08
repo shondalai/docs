@@ -10,6 +10,35 @@ All notable changes to EasyForms will be documented in this file.
 
 ---
 
+## [1.5.0] - 2026-12-08
+
+### 🚀 Added
+- Added new SQL-backed dropdowns field with builder configuration and preview
+- Improved multilingual rendering, validation, and language settings
+- Added use of the shondalai email queue service for sending emails
+- Enhanced dashboard user experience
+
+### 🐛 Fixed
+- Clarified that list module filters only narrow the forms a visitor can see
+- Charged the correct Stripe amount in each currency and matched the checkout total
+- Honored the Manage Integrations permission for provider setup and configuration
+- Required Edit State permission to publish, unpublish, or archive forms
+- Preserved form URLs, conditional rules, and settings when changing publication status
+- Localized rule action and condition counts
+- Fixed email delay resets and explained when queued messages are sent
+- Clarified reply approval, automatic routing, and Google Drive link permissions
+- Corrected device counts, quiz score units, and submission frequency labels
+- Reported saved submission statuses and removed unmeasured drop-off estimates
+- Corrected the Twitter placeholder examples and the quiz analytics empty message
+- Loaded separately installed language packs and respected local translation overrides
+- Used Joomla’s active language for form and integration counts, analytics and expiry dates
+- Fixed CSV headers and preserved multiple answers
+- Prevented lost edits and incorrect manual or AI translation saves
+- Fixed form access checks and translation permissions
+- Fixed integration outcomes across public forms and app API, and added required/optional settings
+- Fixed multilingual forms to load the correct translations and restored the language switcher
+- Prevented uninstalling the package from removing shared libraries
+
 ## [1.4.0] - 2026-09-27
 
 ### 🚀 Added
