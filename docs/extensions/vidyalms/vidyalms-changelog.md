@@ -8,6 +8,12 @@ title: Changelog
 
 All notable changes to VidyaLMS are recorded here. This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-10
+
+### Fixed
+
+- Include missing course language and catalogue scope files in Free packages and gate Free builds on closure checks
+
 ## [1.1.0] - 2026-12-08
 
 ### Added
