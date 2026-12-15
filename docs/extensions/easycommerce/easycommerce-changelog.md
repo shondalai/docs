@@ -6,6 +6,26 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.6.0] - 2026-12-15
+
+### 🐛 Fixed
+- Hid empty bundle sections from shoppers
+- Improved translations, review insights and AI credit formatting
+- Removed EasyCommerce extensions and scheduled tasks safely on uninstall
+- Preserved store data and custom schedules during reinstallation
+- Corrected shipment tracking, delivery notifications and shipping reports
+- Improved product filtering, sales sorting and exports
+- Made stock availability and backorder rules consistent
+- Corrected customer spending, project balances and coupon reports
+- Improved order and subscription email accuracy
+- Corrected receipts, invoices and packing slips
+- Showed accurate payment statuses and refund details in orders
+- Prevented duplicate subscription renewals and clarified billing pause status
+- Fixed default text flashing for a second on the home page
+- Fixed automatic refunds for renewal orders
+- Enabled EasyCommerce task plugins automatically during package updates
+- Removed language query parameters from storefront URLs on single-language sites
+
 ## [1.5.4] - 2026-12-08
 
 ### 🚀 Added
