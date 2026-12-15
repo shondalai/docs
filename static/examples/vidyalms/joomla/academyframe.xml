@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_ACADEMYFRAME</name>
+    <author>Shondalai</author>
+    <version>1.0.0</version>
+    <license>GNU General Public License version 3 or later</license>
+    <description>PLG_SYSTEM_ACADEMYFRAME_DESCRIPTION</description>
+    <namespace path="src">ShondalaiExample\Plugin\System\AcademyFrame</namespace>
+    <files>
+        <folder plugin="academyframe">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_academyframe.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_academyframe.sys.ini</language>
+    </languages>
+</extension>

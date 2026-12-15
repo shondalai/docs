@@ -23,7 +23,7 @@ courses and learner progress stay in place.
 | Learner access | Self-enrolment, manual enrolment and course prerequisites | Organization access, seats, invitations and delegated administration |
 | Paid courses | WooCommerce or EasyCommerce integration | Included |
 | Progress | Learner dashboard, course progress, activity and gradebook | Additional reports and assessment analysis |
-| Certificates | Automatic HTML certificates that learners can download and print, with verification and revocation | Template design, PDF certificates, correction/reissue and advanced credentials |
+| Certificates | Printable HTML certificates, standard wording refresh, embedded issuer logos, verification and revocation | Certificate Studio, language variants by learner preference, QR codes, native PDF generation, correction and reissue |
 | Reporting exports | Not included | CSV, JSON, Excel and PDF, with schedules |
 | Email | Essential notifications, editable templates and learner preferences | Custom automation rules and additional channel integrations |
 | Organization training | Not included | Organizations, units, members, seats and organization learning pages |
@@ -39,7 +39,7 @@ courses and learner progress stay in place.
 
 Install the main package for your platform, create a course, add lessons and choose how learners can enrol. You can teach a free course or connect it to a product in your shop. The shop handles payment methods, invoices, refunds and subscriptions; VidyaLMS handles learning access.
 
-When a learner completes a course, Free can issue a certificate with a verification code. Learners can download the HTML certificate and print it using their browser. A visual certificate editor and PDF generation are Pro features.
+When a learner completes a course, Free can issue a certificate with a verification code. Learners can download the HTML certificate and print it using their browser. Both editions let you [refresh the standard wording and preserve your logo](../credentials/certificates.md). With Pro you can publish several translations of one design and automatically select the appropriate one for each learner.
 
 ## Adding Pro later
 

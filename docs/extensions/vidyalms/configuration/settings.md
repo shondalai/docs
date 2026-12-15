@@ -14,7 +14,7 @@ Open **VidyaLMS → Settings** on either platform. Use **Find a setting** when y
 | **General** | Academy name and public site base URL | Enter your academy name. Leave the URL empty unless the automatically detected address is wrong. |
 | **Learner experience** | Navigation, header branding, spacing, and inactivity timeout | Use top navigation for a learning area inside an existing website. |
 | **Catalogue & enrolment** | Courses per catalogue page and self-enrolment | Choose a manageable page size between 1 and 50. Enable self-enrolment only when learners should be able to join eligible courses themselves. |
-| **Certificates & credentials** | Default issuer logo and public verification addresses | Use a public logo. Keep default routes unless you deliberately host verification elsewhere. |
+| **Certificates & credentials** | Issuer, logo copy, standard certificate wording and public verification | [Refresh translations and preserve the logo](../credentials/certificates.md). Check the administration language before replacing the standard wording. |
 | **Email & notifications** | Unsubscribe address and bounce domain | Use the site's default unsubscribe route; arrange bounce-domain changes with your email administrator. |
 | **Files & storage** | Upload limits, private folder, and import-source retention | Check hosting limits before increasing a file size. |
 | **Network & security** | External hosts integrations may contact and request timeout | Add only the service hosts your configured integrations need. |
@@ -45,7 +45,7 @@ If someone else edits settings while your form is open, reload the latest values
 | How messages are delivered | **Notifications → Channels** |
 | Email wording and branding | **Email templates** |
 | The sender address or SMTP connection | Joomla mail settings or your WordPress mail plugin |
-| A certificate design | **Certificates → Templates & customization** in Pro; Free uses a standard printable certificate |
+| A certificate design | **Certificates → Templates & customisation** in Pro. Free provides **Manage issued certificates** and a standard printable design. |
 | A teaching permission | Joomla permissions or WordPress user roles, plus the course teaching team |
 
 </div>

@@ -31,7 +31,7 @@ const sidebars: SidebarsConfig = {
       'communication/notifications', 'communication/email-templates', 'communication/automations',
     ]},
     {type: 'category', label: 'Certificates and reports', items: [
-      'credentials/certificates', 'credentials/credits-badges',
+      'credentials/certificates', 'credentials/credits-badges', 'credentials/custom-renderers',
       'reports/reports', 'reports/learning-time',
     ]},
     {type: 'category', label: 'AI and connected tools', items: [
