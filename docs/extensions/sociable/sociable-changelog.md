@@ -14,6 +14,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [3.4.1] - 2026-12-22
+
+### 🚀 Added
+- Allow members to keep their profile name synchronized with Joomla
+
+### 🐛 Fixed
+- Unable to save user profile when user plugin is enabled
+- Resolve profile link errors when viewing activities in the administrator dashboard
+- Migrate legacy avatars and photos without losing original files
+- Prevent incomplete upgrades from breaking Joomla site access
+- Preserve member profiles, community content and relationships during upgrades
+- Resolve database errors when upgrading from Sociable 2.x
+- Prevent the mobile navigation menu from partially appearing when closed
+- Display event cover images consistently across listings and event pages
+- Save feed sidebar visibility settings correctly
+- Resolve email validation errors during registration on fresh installations
+- Correct administrator labels, report counts and field descriptions
+- Improve localization of attendee counts and moderation notifications
+- Display referral rewards according to configured settings
+- Clarify messaging restrictions and group visibility
+- Improve bulk invitation validation and retry failed addresses
+- Enable invitation and membership actions directly from notifications
+- Resolve bulk language updates for selected posts
+
 ## [3.4.0] - 2026-12-08
 
 ### 🚀 Added
