@@ -9,7 +9,7 @@ Design your own certificate, attach it to a course, update people who already ho
 
 <VideoPlayer id="E10" />
 
-It shows features of VidyaLMS Pro. Your site needs VidyaLMS 1.2.0 or later. The narration is a computer voice.
+It shows features of VidyaLMS Pro. Your site needs VidyaLMS 1.2.0 or later.
 
 ## Guides for this video
 

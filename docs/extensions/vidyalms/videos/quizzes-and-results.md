@@ -9,7 +9,7 @@ Write a quiz with the six Free question types, set the rules of an attempt, and 
 
 <VideoPlayer id="E04" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

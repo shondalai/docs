@@ -9,7 +9,7 @@ Set a practical assignment with a rubric, grade a queue of work with the keyboar
 
 <VideoPlayer id="E05" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

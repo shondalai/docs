@@ -9,7 +9,7 @@ Decide what completes a course, issue certificates, set up your emails and check
 
 <VideoPlayer id="E06" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

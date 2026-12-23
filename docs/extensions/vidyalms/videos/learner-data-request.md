@@ -9,7 +9,7 @@ A learner asks for a copy of their data, or asks you to delete it. This short vi
 
 <VideoPlayer id="B3" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

@@ -9,7 +9,7 @@ Build a complete course from an empty form: modules, reading and video lessons, 
 
 <VideoPlayer id="E02" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

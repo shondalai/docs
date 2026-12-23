@@ -9,7 +9,7 @@ VidyaLMS runs on Joomla and on WordPress. This short video shows what is the sam
 
 <VideoPlayer id="B2" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

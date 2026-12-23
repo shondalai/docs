@@ -9,7 +9,7 @@ Add the Pro edition, keep your questions in reusable banks, try the Pro question
 
 <VideoPlayer id="E07" />
 
-It shows both editions, and the badge in the picture tells you which one a feature needs. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It shows both editions, and the badge in the picture tells you which one a feature needs. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

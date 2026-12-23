@@ -9,7 +9,7 @@ Install VidyaLMS on Joomla 6 or WordPress, give learners a way in, match it to y
 
 <VideoPlayer id="E01" />
 
-It uses the Free edition. It was recorded on VidyaLMS 1.1.1. The narration is a computer voice.
+It uses the Free edition. It was recorded on VidyaLMS 1.1.1.
 
 ## Guides for this video
 

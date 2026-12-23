@@ -14,8 +14,11 @@ const sidebars: SidebarsConfig = {
       'videos/feedback-and-item-analysis',
       'videos/cohorts-and-scorm',
       'videos/certificate-designer-and-badges',
+      'videos/train-an-organisation',
+      'videos/automations-and-imports',
       {type: 'category', label: 'Quick answers', collapsed: false, items: [
-        'videos/vidyalms-on-wordpress', 'videos/learner-data-request',
+        'videos/course-in-two-languages', 'videos/vidyalms-on-wordpress',
+        'videos/learner-data-request', 'videos/keyboard-and-screen-reader',
       ]},
     ]},
     {type: 'category', label: 'Getting started', collapsed: false, items: [

@@ -9,7 +9,7 @@ Run a course for a scheduled group, open content over time, remind learners who 
 
 <VideoPlayer id="E09" />
 
-It shows features of VidyaLMS Pro. Your site needs VidyaLMS 1.2.0 or later. The narration is a computer voice.
+It shows features of VidyaLMS Pro. Your site needs VidyaLMS 1.2.0 or later.
 
 ## Guides for this video
 
