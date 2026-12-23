@@ -8,6 +8,27 @@ title: Changelog
 
 All notable changes to VidyaLMS are recorded here. This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses [Semantic Versioning](https://semver.org/).
 
+## [1.2.1] - 2026-12-23
+
+Learning time that counts YouTube and Vimeo lessons, an easier way in for organization managers, and imports and reports that tell you more. If you use VidyaLMS Pro, update VidyaLMS and VidyaLMS Pro together.
+
+### Free
+
+- Count the learning time of YouTube and Vimeo lessons while the video plays. When the learner pauses it, counting stops after the idle limit in your settings.
+- Load the whole page when a learner opens a course in another language on Joomla, so the menu, the language switcher and the page language change too.
+- Give screen readers the title of the new page after a learner opens a link.
+- Announce the right position when a learner puts an answer in order with the keyboard.
+- Choose an access restriction with the arrow keys without adding one at every step. Press Enter or use the Add button to add your choice.
+
+### Pro
+
+- Let organization managers sign in to the administrator area and go straight to their organizations, without the course screens they cannot use. New Joomla installations set this up. On a Joomla site you update, allow Administrator Login for the "Organisation administrators" group in Global Configuration, Permissions.
+- Show what happened in an organization in plain words, with names, dates and the newest activity first.
+- Warn in the import preview about lessons and questions of an unknown type, and leave them out of the totals.
+- Show a failed import as failed in the import history and in System health.
+- Make PDF files of wide reports, such as Active learning time. A PDF holds up to 8 pages. For longer reports, choose Excel or CSV.
+- Choose conditions and actions of an automation with the arrow keys without adding one at every step.
+
 ## [1.2.0] - 2026-12-23
 
 More dependable quizzes, certificates and badges that are easier to work with, and automations, member imports and reports that say what happened. If you use VidyaLMS Pro, update VidyaLMS and VidyaLMS Pro together: an older Pro can refuse some certificates made with this version.
