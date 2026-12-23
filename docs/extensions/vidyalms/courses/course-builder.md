@@ -5,6 +5,8 @@ description: Use the course directory and builder to organize content, access, a
 
 Open **Courses** in VidyaLMS. Search by title, filter by category or publication state, and choose the list or card view that helps you find your work. Enrolment and completion figures help you see which courses are in use before making a major change.
 
+<WatchVideo items="E02/2 E02/5" />
+
 ## Understand the builder
 
 <div className="table-wrapper" tabIndex={0} role="region" aria-label="Scrollable reference table">

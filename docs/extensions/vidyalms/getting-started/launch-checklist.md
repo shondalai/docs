@@ -7,6 +7,8 @@ Run these checks with the same theme, email service, shop, and permissions you w
 
 Skip the organization, report-export and custom-automation checks on Free; those features require Pro. Free still supports the teaching, sales, email and standard-certificate checks below. See [Free and Pro compared](../help/free-pro.md).
 
+<WatchVideo items="E06/5" />
+
 ## Website and navigation
 
 - Open the catalogue, My learning, achievements, organizations, and notification preferences from the public navigation.

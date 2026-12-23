@@ -5,6 +5,8 @@ description: Add learners to courses, manage access dates, and understand suspen
 
 A website account identifies a person. An **enrolment** connects that person to a course. Their **access** determines whether they can enter it today. Keeping these separate lets you suspend access without throwing away the learner's work.
 
+<WatchVideo items="E03/2" />
+
 ## Enrol someone yourself
 
 1. Make sure the person has a Joomla or WordPress account.

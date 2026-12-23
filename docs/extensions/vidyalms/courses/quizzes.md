@@ -5,6 +5,8 @@ description: Author questions, choose quiz settings, use banks and pools, and un
 
 Create a **Quiz** lesson from the course curriculum. Once saved, it opens an editor with **Questions**, **Selection rules**, **Quiz settings**, **Grading policies**, **Lesson details**, and **Access & release**.
 
+<WatchVideo items="E04/2 E07/5 E08/1" />
+
 ## Write the first questions
 
 1. Select **Add question** and choose a response format.

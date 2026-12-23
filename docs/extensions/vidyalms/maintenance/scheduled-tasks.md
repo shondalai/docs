@@ -7,6 +7,8 @@ Some actions finish in the background so a person does not have to leave a brows
 
 Free needs scheduled processing for learning progress, notifications, standard certificates and shop access. Pro adds work for reports, imports, organizations, AI and automations. Configure the tasks offered by the packages installed on your site.
 
+<WatchVideo items="E01/5 E12/4" />
+
 ## Joomla setup
 
 Enable the installed VidyaLMS task plugin, then open **System → Manage → Scheduled Tasks**. Configure the supplied task types appropriate to your site.

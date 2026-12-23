@@ -5,6 +5,8 @@ description: Upload SCORM 2004 courses in Pro, choose how they complete and chec
 
 If you already create courses in iSpring, you can use a SCORM 2004 export as a lesson in VidyaLMS Pro. The player, package upload and tracking are included in Pro for both Joomla and WordPress. You do not need to buy another player or connect an external learning record store.
 
+<WatchVideo items="E09/4" />
+
 ## Before you upload
 
 Install matching versions of VidyaLMS Free and Pro. Your site needs working private storage and PHP's ZIP and DOM extensions. Ask your administrator to check **Settings → Files & storage** if uploads or downloads are unavailable.

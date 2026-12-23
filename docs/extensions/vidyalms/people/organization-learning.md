@@ -7,6 +7,8 @@ description: Release courses, assign required training, and help learners find t
 
 An organization needs to know which courses it may offer. A member then needs an appropriate assignment or seat to take the training. This prevents joining an organization from accidentally unlocking your entire catalogue.
 
+<WatchVideo items="E11/4" />
+
 ## Release a course
 
 1. Open **Organizations**, select the organization, and open **Course access**.

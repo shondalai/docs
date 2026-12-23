@@ -26,6 +26,10 @@ Most teaching and administration screens work the same way on both platforms. In
 
 New administrators can start with the [workspace tour](getting-started/workspace.md). For help to share with students, use the [learner's guide](learner-guide.md).
 
+## Prefer to watch?
+
+The [VidyaLMS video course](videos/index.md) builds a real academy from an empty site. Start with [episode 1](videos/install-and-set-up.md), or pick the episode you need. Many of these guides also link to the matching part of a video.
+
 ## What would you like to do?
 
 - **Make the academy feel like your site:** choose your [header, navigation, and appearance](configuration/learner-experience.md).

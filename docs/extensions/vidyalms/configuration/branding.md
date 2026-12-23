@@ -7,6 +7,8 @@ Open **VidyaLMS → Settings → Appearance**. The branding editor is included i
 
 Your design applies to the catalogue, course details, My learning, assessments and the course player. These pages share a brand, but keep their own layouts: a course listing still looks like a listing, and a lesson keeps its study controls.
 
+<WatchVideo items="E01/4" />
+
 ## Start with a design
 
 1. Choose **VidyaLMS**, **Ocean**, **Forest** or **Site template** as a starting point.

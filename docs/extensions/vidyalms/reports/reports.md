@@ -7,6 +7,8 @@ Free includes the dashboard, course progress, gradebook and scoped learner activ
 
 Open **Reports** and choose a report from the catalogue. Start with the question you need to answer, then choose the smallest useful scope.
 
+<WatchVideo items="E05/4 E12/2" />
+
 ## Choose a report
 
 <div className="table-wrapper" tabIndex={0} role="region" aria-label="Scrollable reference table">

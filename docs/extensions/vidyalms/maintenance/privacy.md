@@ -5,6 +5,8 @@ description: Review learning evidence, respond to data requests, and control acc
 
 Learning records can contain personal information: enrolments, activity, scores, assignment photos, feedback, certificates, and communication preferences. Decide who needs this information and how long your academy needs to keep it.
 
+<WatchVideo items="B3" />
+
 ## Limit everyday access
 
 Give instructors access to the courses they teach and organization managers access to their own organization. Use a separate administrator account for site-wide configuration. See [users and permissions](../configuration/users-permissions.md).

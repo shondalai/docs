@@ -5,6 +5,8 @@ description: Create certificate templates, connect them to course completion, an
 
 Open **Certificates** to work with issued certificates and their templates. A template is the reusable design. An issued certificate is one person's recorded achievement.
 
+<WatchVideo items="E06/1 E10/1" />
+
 ## Set the issuer and preserve the logo
 
 Open **Settings → Certificates & credentials** on Joomla or WordPress. In Free, **Manage issued certificates** opens the list of awards. In Pro, **Manage certificates and templates** also gives you access to Certificate Studio.

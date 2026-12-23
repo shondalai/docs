@@ -7,6 +7,8 @@ You can offer an English course and a German course on the same site, give each 
 
 There are two language choices to keep in mind. **Content language** describes the material an author has written. **Interface language** controls labels, buttons, and messages. Changing the interface does not translate a lesson. See [Translate VidyaLMS](languages.md) for interface translations.
 
+<WatchVideo items="B1" />
+
 ## Prepare Joomla
 
 Set up Joomla's Content Languages, language-specific home pages, Language Filter plugin, and Language Switcher module as you would for any multilingual Joomla site. Install the frontend language packs you want visitors to use. VidyaLMS uses Joomla's enabled Content Languages for course selection; it does not maintain another language list.

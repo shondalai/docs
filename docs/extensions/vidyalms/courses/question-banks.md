@@ -5,6 +5,8 @@ description: Create shared or course-owned banks, organize folders, version ques
 
 Open **Question banks** to keep reusable assessment content in one place. A bank can belong to the whole site or to a course, depending on your permissions. Folders help you organize questions by topic, outcome, or difficulty.
 
+<WatchVideo items="E07/2" />
+
 ## Create a bank
 
 1. Create a bank with a recognizable name and description.

@@ -5,6 +5,8 @@ description: Add reading, video, resource, assignment, and quiz lessons and choo
 
 A module groups related lessons. A lesson gives the learner one clear activity. Short, purposeful lessons make progress easier to understand than one long page containing everything.
 
+<WatchVideo items="E02/3 E02/4" />
+
 ## Add and arrange content
 
 1. Open a course's **Curriculum**.

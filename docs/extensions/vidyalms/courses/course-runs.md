@@ -7,6 +7,8 @@ A **course run**, also called a cohort, is a delivery of a course for a particul
 
 Course-run scheduling and advanced release policies require the supporting package. If the tools are absent, use the course's ordinary dates and prerequisites, or ask the administrator to check the installed edition.
 
+<WatchVideo items="E09/1" />
+
 ## Create a run
 
 1. Open the course's **Course tools → Course runs**.

@@ -43,3 +43,12 @@ Run `npm run typecheck` and `npm run build` from the portal. Inspect warnings: e
 The initial validation checked all 47 pages, 179 relative source links, and 544 rendered article/pagination links and anchors. The production build reported unrelated pre-existing warnings in Community Surveys, Sociable, and CjForum documentation. These guides do not change those areas.
 
 Publishing is a separate deployment step. Do not edit the generated `build/` output or use the EasyForms sync script to replace the VidyaLMS user guides.
+
+## Video course
+
+The course lives at `/vidyalms/videos`: one page per episode, a page per quick answer, and pointers from the matching guides.
+
+- `src/data/vidyalms-videos.ts` lists every public video with its YouTube id, length and chapter times. A video that is not public yet stays out of this list.
+- `docs/extensions/vidyalms/videos/` holds the pages with the transcripts. Add a new page to the **Video course** category in `sidebars-vidyalms.ts`.
+- `<WatchVideo items="E04/1 E07/3" />` in a guide shows a card for chapter 1 of episode 4 and chapter 3 of episode 7. An id without a chapter points to the whole video, and an id that is not in the list shows nothing.
+- `static/img/vidyalms/videos/` holds the pictures. The player contacts YouTube only after the visitor presses play.

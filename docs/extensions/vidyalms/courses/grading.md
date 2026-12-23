@@ -7,6 +7,8 @@ Open **Gradebook** from the course's teaching tools. Work from the assessment qu
 
 You need grading permission for the course. A site manager may have a wider view than an instructor assigned to one course.
 
+<WatchVideo items="E05/3 E04/5 E08/2" />
+
 ## Assess a submission
 
 1. Open the learner's pending work and confirm the course, lesson, and attempt.

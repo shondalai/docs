@@ -5,6 +5,8 @@ description: Activate VidyaLMS, add learning pages and blocks, configure instruc
 
 The current WordPress plugin declares **WordPress 6.4 or later and PHP 8.1 or later**. Your theme, hosting service, and other plugins may require newer versions. Use an HTTPS site and back up the database and files before installation.
 
+<WatchVideo items="E01/2 B2" />
+
 ## Install VidyaLMS
 
 1. In the WordPress dashboard, open **Plugins → Add New Plugin → Upload Plugin**.

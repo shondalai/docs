@@ -5,6 +5,8 @@ description: Give people the permissions they need without granting unnecessary 
 
 VidyaLMS uses your existing Joomla or WordPress accounts. A learner should sign in with the same account they use to buy courses and join organizations. Creating a second account with another address can make paid access appear to be missing.
 
+<WatchVideo items="E02/1" />
+
 ## Choose the right responsibility
 
 <div className="table-wrapper" tabIndex={0} role="region" aria-label="Scrollable reference table">

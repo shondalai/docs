@@ -35,6 +35,8 @@ courses and learner progress stay in place.
 
 </div>
 
+<WatchVideo items="E07/1" />
+
 ## Starting with Free
 
 Install the main package for your platform, create a course, add lessons and choose how learners can enrol. You can teach a free course or connect it to a product in your shop. The shop handles payment methods, invoices, refunds and subscriptions; VidyaLMS handles learning access.

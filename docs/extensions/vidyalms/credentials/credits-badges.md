@@ -7,6 +7,8 @@ description: Configure available recognition options and understand the dependen
 
 Certificates, continuing-education credit, and badges recognize different things. Choose the form that matches what your academy is actually authorized to award.
 
+<WatchVideo items="E10/4" />
+
 ## Continuing-education credit
 
 Where credit settings are available, select the supported credit scheme and enter the course's credit information. Review how the value appears on the learner's record and certificate.

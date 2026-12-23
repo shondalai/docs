@@ -3,6 +3,21 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
     'overview',
+    {type: 'category', label: 'Video course', link: {type: 'doc', id: 'videos/index'}, items: [
+      'videos/install-and-set-up',
+      'videos/build-your-first-course',
+      'videos/enrol-learners',
+      'videos/quizzes-and-results',
+      'videos/assignments-and-grading',
+      'videos/certificates-emails-and-launch',
+      'videos/question-banks-and-pro-questions',
+      'videos/feedback-and-item-analysis',
+      'videos/cohorts-and-scorm',
+      'videos/certificate-designer-and-badges',
+      {type: 'category', label: 'Quick answers', collapsed: false, items: [
+        'videos/vidyalms-on-wordpress', 'videos/learner-data-request',
+      ]},
+    ]},
     {type: 'category', label: 'Getting started', collapsed: false, items: [
       'getting-started/joomla', 'getting-started/wordpress',
       'getting-started/workspace',
@@ -35,7 +50,7 @@ const sidebars: SidebarsConfig = {
       'reports/reports', 'reports/learning-time',
     ]},
     {type: 'category', label: 'AI and connected tools', items: [
-      'ai/ai-assistants', 'integrations/advanced-learning', 'integrations/community-mobile',
+      'ai/ai-assistants', 'integrations/advanced-learning', 'integrations/scorm', 'integrations/community-mobile',
     ]},
     {type: 'category', label: 'Maintain your site', items: [
       'maintenance/import-export', 'maintenance/scheduled-tasks',

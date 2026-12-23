@@ -9,6 +9,8 @@ A **seat** is a training place in a course. A **seat pool** records how many pla
 
 Seat-management features depend on the installed organization package and your permissions.
 
+<WatchVideo items="E11/4" />
+
 ## Prepare a pool
 
 1. Release the course to the organization in **Course access**.

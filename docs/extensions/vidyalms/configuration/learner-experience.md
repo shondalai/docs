@@ -7,6 +7,8 @@ Open **Settings → Learner experience**. These choices apply to all learners. L
 
 For colors, typography, card and button shapes, reusable presets and template integration, open **Settings → Appearance**. See [Design your learning area](branding.md).
 
+<WatchVideo items="E01/3" />
+
 ## Choose a navigation layout
 
 **Top navigation** places the learning links beside your academy name. It suits a course area that forms part of a larger Joomla or WordPress website.

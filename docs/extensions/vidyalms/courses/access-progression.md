@@ -5,6 +5,8 @@ description: Decide who can join a course and when each lesson or module becomes
 
 Access answers “May this person study here?” Progression answers “What can they open next?” Configure both when the order of learning matters.
 
+<WatchVideo items="E03/4 E09/2" />
+
 ## Set course access
 
 Open **Access → Visibility & pricing** in the course builder. Choose **Free** or **Paid** and set the catalogue visibility. A paid course also needs a mapped shop product; selecting Paid does not create a price or checkout.

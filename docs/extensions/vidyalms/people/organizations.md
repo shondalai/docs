@@ -7,6 +7,8 @@ description: Create organizations, manage members and units, and delegate admini
 
 An organization keeps a company's or team's people and learning together. Several organizations can share your academy while keeping their administration and reports separate.
 
+<WatchVideo items="E11/1" />
+
 ## Create an organization
 
 Open **Organizations** and create a new record. Give it a recognizable name and a short address using lowercase letters, numbers, and hyphens. Choose the address carefully: it is the organization's stable identifier and cannot be renamed like the display name.

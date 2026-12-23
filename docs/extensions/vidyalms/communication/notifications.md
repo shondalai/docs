@@ -5,6 +5,8 @@ description: Choose delivery channels, decide which events send messages, and re
 
 Open **Notifications** in the VidyaLMS workspace. A useful setup has three parts: a working delivery channel, a rule that decides when to send, and a template containing the message.
 
+<WatchVideo items="E06/3" />
+
 ## Choose the channels you need
 
 Use **Channels** to enable and configure the available delivery methods. **Email** uses your CMS's configured mail service. Check Joomla's mail settings or your WordPress mail delivery setup before investigating the LMS queue.

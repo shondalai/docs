@@ -9,6 +9,8 @@ Open **Automations** to connect an event with one or more actions. For example, 
 
 The available actions depend on installed features and your permissions. An automation cannot grant its owner rights they do not already have.
 
+<WatchVideo items="E12/1" />
+
 ## Start with a workflow
 
 Use **Your automations** to create a workflow, or begin with an appropriate **Starter workflow**. Give it a name that explains the result, such as “Remind new learners to start their course.”

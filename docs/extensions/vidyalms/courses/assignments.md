@@ -5,6 +5,8 @@ description: Configure multiple-photo submissions, instructor approval, resubmis
 
 An **Assignment** lesson lets a learner submit practical work for an instructor to assess. One submission can contain several JPG or PNG photos. The learner and instructor can return to the submission history to review earlier files, dates, scores, and feedback.
 
+<WatchVideo items="E05/1" />
+
 ## Set up the assignment
 
 Add an Assignment lesson in **Curriculum** and explain what the learner must produce. Include the required views, file expectations, and how the work will be assessed.

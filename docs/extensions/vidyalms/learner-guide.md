@@ -5,6 +5,8 @@ description: Find courses, resume lessons, submit assignments, review feedback, 
 
 Sign in using the account your academy gave you or the one you used to buy or join a course. The website may use a top menu or a sidebar; your academy chooses the layout.
 
+<WatchVideo items="E03/3 B4" />
+
 ## Find your learning
 
 **Explore courses** shows the catalogue. Search by a title or keyword and use the available category filters. Open a course to read its description and access requirements.

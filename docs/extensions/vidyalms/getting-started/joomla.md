@@ -5,6 +5,8 @@ description: Install the Joomla package, publish learning pages, configure permi
 
 Use this guide for **Joomla 6 with PHP 8.3 or later**. These are the minimum versions checked by the current Joomla package. Ask your hosting company to check them if you do not manage the server yourself.
 
+<WatchVideo items="E01/1" />
+
 ## Before you begin
 
 You need a Joomla administrator account that can install extensions, the VidyaLMS Joomla package, and a backup of the site. Start on a test copy if the website already serves customers. Confirm that your site uses HTTPS and can send an ordinary Joomla test email.

@@ -5,6 +5,8 @@ description: Understand the response formats, marking choices, and accessibility
 
 Choose a format that tests the skill you want to assess. The question picker shows the formats supplied by the packages installed on your site. Familiar presets may share an underlying format, so the number of names in the picker is not a count of separate marking engines.
 
+<WatchVideo items="E04/1 E07/3" />
+
 ## Core question formats
 
 <div className="table-wrapper" tabIndex={0} role="region" aria-label="Scrollable reference table">

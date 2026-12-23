@@ -5,6 +5,8 @@ description: Customize notification wording, branding, languages, and delivery s
 
 Open **Email templates** to change the messages learners and instructors receive. A template supplies the wording and design. A notification rule or another supported workflow decides when it is used.
 
+<WatchVideo items="E06/4" />
+
 ## Edit a template
 
 1. Find the template for the event you want to change.

@@ -7,6 +7,8 @@ description: Plan a transfer, preview supported content, and review import resul
 
 Open **Import and transfer** for the importers installed on your site. Importing learning content, importing people, and exporting a report are different tasks. Choose the tool that matches the information you are moving.
 
+<WatchVideo items="E08/4 E12/3" />
+
 ## Prepare a small transfer first
 
 Back up the destination site and keep the original export. Start on a test site with one representative course containing the lesson and assessment types you actually use.

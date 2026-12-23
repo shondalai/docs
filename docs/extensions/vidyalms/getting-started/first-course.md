@@ -7,6 +7,8 @@ Start with a small course you can finish in a few minutes. One reading lesson an
 
 On Joomla, open **Components → VidyaLMS**. On WordPress, open **VidyaLMS** in the dashboard. The following steps use the shared course builder.
 
+<WatchVideo items="E02" />
+
 ## 1. Give the course a clear introduction
 
 Open **Courses → New course**, enter a title, and create the course. In **Course details**, add a short summary, a description of what learners will achieve, and a category. Add a cover image if you have one. Set the language and level so people know what to expect.
