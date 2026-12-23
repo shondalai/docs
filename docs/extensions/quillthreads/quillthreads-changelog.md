@@ -9,6 +9,19 @@ sidebar_position: 17
 
 Release notes for QuillThreads. The newest version is always at the top. You can update from within Joomla at **System → Update → Extensions** whenever a new release appears.
 
+## [1.2.1] - 2026-12-23
+
+### 🚀 Added
+- Add Serbian Latin translations across QuillThreads and its bundled extensions
+
+### 🐛 Fixed
+- Prevent incorrect missing Core library warnings during installation
+- Remove the component and Latest Comments module when uninstalling QuillThreads
+- Include shared articles when the current site language is unavailable in Content Languages
+- Clarify how minimum submit time affects guest comments
+- Display the correct moderation status in long discussions
+- Show attachment upload errors and allow retries without reposting comments
+
 ## [1.2.0] - 2026-12-08
 
 ### 🚀 Added
