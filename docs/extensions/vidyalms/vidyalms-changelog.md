@@ -8,6 +8,45 @@ title: Changelog
 
 All notable changes to VidyaLMS are recorded here. This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and uses [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-23
+
+More dependable quizzes, certificates and badges that are easier to work with, and automations, member imports and reports that say what happened. If you use VidyaLMS Pro, update VidyaLMS and VidyaLMS Pro together: an older Pro can refuse some certificates made with this version.
+
+### Free
+
+- Save the marking and timing rules of a quiz reliably, and keep the rules set on one screen when another screen is saved.
+- Save forward-only quizzes one screen at a time so no answer is lost, and give learners a clear way out when an answer cannot be saved.
+- Keep right answers hidden after you change who may see the results.
+- Stop instructors from saving score conditions that can never be met, and say more clearly why a lesson is not open yet.
+- Show the learner's name instead of a number on individual access exceptions.
+- Keep a copy of the issuer's logo on new certificates, so replacing the picture does not change earlier ones.
+- Refresh the wording of the standard certificate after you update a translation.
+- Correct course links and canonical addresses on multilingual Joomla sites.
+- Show the VidyaLMS blocks with their real styling in the WordPress editor.
+- Correct misleading messages about notifications, privacy and file uploads, and improve translations and plural forms.
+
+### Pro
+
+- Print the signer's name and role on certificates.
+- Choose the logo and signature of a certificate from your files, see the settings next to the page, and let each design check name the element it is about.
+- Link certificate templates in several languages, so each learner gets the one in their preferred language.
+- Count only certificates in the status of a reissue.
+- Add a picture to a badge, create one without a technical key, choose learners by name when you award it, and reach every award.
+- Show learners the picture and description of their badges, and name the continuing education fields they fill in.
+- Open the invitation, organization and AI activity pages again. They showed the achievements page, so nobody could accept an invitation.
+- List the lines of a member file that could not be imported, each with its reason, and refresh the member list when the import ends.
+- Prevent duplicate courses when an interrupted import is run again.
+- Keep to the size limit of a cohort, and show accurate waiting list guidance.
+- End automation runs as completed or failed instead of leaving them on Running, and rehearse a rule before you switch it on.
+- Choose courses by name in automation rules, and show the action and the learner by name in the result.
+- Export reports about one course, and download the file from the Reports page when it is ready.
+- Schedule reports with a clock time and the name of the weekday.
+- Make random draws pick the questions their conditions describe, choose folders, objectives and authors by name, and set how many questions come from each difficulty band.
+- Draw questions that need manual marking only when the teacher allows it.
+- Upload the picture of a picture question in the question editor, see it in the learner preview, and save new hotspot questions with default scoring.
+- Show the server's reasons when a question cannot be saved.
+- Keep the shared Shondalai library and licensing plugin in place when VidyaLMS Pro is uninstalled, because other extensions may still use them.
+
 ## [1.1.1] - 2026-12-10
 
 ### Fixed
