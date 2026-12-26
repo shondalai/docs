@@ -5,6 +5,10 @@ sidebar_label: Moderating posts in CjForum
 sidebar_position: 8
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF23/1 CF25/2 CF45/3" />
+
 CjForum moderation features are built into the permission system which allows greater control on which user group you want to allow post moderation.
 
 To access permission settings, go to Components -> CjForum -> Click on Options button on the toolbar and click on the Permissions tab.

@@ -9,6 +9,8 @@ sidebar_position: 1
 
 Modern, type-safe APIs for integrating CjForum features into your Joomla extensions.
 
+<WatchVideo items="CF51/1" />
+
 ## Introduction
 
 The CjForum SDK (version 6.0+) provides a comprehensive set of modern, namespace-based APIs that allow third-party developers to easily integrate CjForum features into their Joomla extensions. Built with Joomla 4/5/6 best practices, the SDK offers:

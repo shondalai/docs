@@ -5,6 +5,10 @@ sidebar_label: Configure Search Engine Friendly URLs for CjForum
 sidebar_position: 19
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF37/2 CF50/1" />
+
 Search engine optimization is the key in developing any forum extension. CjForum comes with many search engine optimizations built-in such as proper meta tags, titles, microdata elements for topics, authors etc. However few things which you have to take care of in order to make these things complement to your SEO optimizations. Url structure is one such thing you need to build. Make a note of the following points.
 
 - Once you build your URLs, it will become pretty touch to change them later as such changes will result in 404 page not found errors. So planning is the key to building any website.

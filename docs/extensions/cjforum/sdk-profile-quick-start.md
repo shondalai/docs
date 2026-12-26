@@ -9,6 +9,8 @@ sidebar_position: 2
 
 Learn how to integrate CjForum user profiles, avatars, and profile links into your Joomla extension in just a few minutes.
 
+<WatchVideo items="CF18/1 CF19/2" />
+
 ## Prerequisites
 
 - CjForum 6.0+ installed
@@ -497,5 +499,5 @@ try {
 | `getUserStats()` | Get user statistics |
 | `prefetchProfiles()` | Batch load profiles |
 
-See the [Complete Integration Guide](sdk-integration-guide#profile-api) for full API reference.
+See the [Complete Integration Guide](sdk-integration-guide#profile-system-api) for full API reference.
 

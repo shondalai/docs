@@ -5,6 +5,10 @@ sidebar_label: Setting up user points for various activities
 sidebar_position: 4
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF22/1" />
+
 CjForum points system allows any Joomla extension to award points to users based on the activity they perform such as writing an article, reading an article, asking a question, voting on a poll etc. To make it possible, it comes with an extendable points rules system which can be used by the extensions to award points.
 
 ## Setup points rules

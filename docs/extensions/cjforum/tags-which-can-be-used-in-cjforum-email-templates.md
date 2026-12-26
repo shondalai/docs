@@ -7,6 +7,8 @@ sidebar_position: 3
 
 CjForum sends emails using templates that you define in the backend. The following tags can be used in your email templates.
 
+<WatchVideo items="CF28/2 CF47/3" />
+
 **In subject:**
 
 - `{TOPIC_TITLE}` &#8211; this tag will be replated with actual topic title

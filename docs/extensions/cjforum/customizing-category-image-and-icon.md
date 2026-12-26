@@ -5,6 +5,10 @@ sidebar_label: Customizing category image and icon
 sidebar_position: 16
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF02/1" />
+
 CjForum allow you to configure category icon in two ways.
 
 - Upload image

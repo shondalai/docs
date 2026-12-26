@@ -5,6 +5,10 @@ sidebar_label: Installing and configuring CjForum
 sidebar_position: 12
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF04/1 CF05/2 CF06/2" />
+
 ## Installation
 
 CjForum package includes the main component, modules, and plugins required to build the full forum feature. 
