@@ -6,6 +6,82 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.7.0] - 2026-12-26
+
+### ⚠️ Read this before you update
+- Free trials, sign-up fees, the length of a subscription and Sold Individually had no effect until now. They work since this version. Running shops keep charging what they charge today: the update switches stored values off once and the product form shows them as "Not in use". Open the product and click "Use these values" when you want them.
+- Enter these values again, because older versions never stored or never used them: Authorized Emails of a coupon, Cost per kg of a weight based method, and the cost of Local Pickup.
+- Orders with bank transfer, check or cash on delivery now hold their stock and coupons for up to 31 days until they are paid or cancelled. It was 30 minutes before.
+- The switches Enable Checkout, Bank Transfer, Check and Cash on Delivery work now. The update sets them to what your shop offered before.
+- Automatic invoice mails, the Download Ready mail and Meaning-based Search never worked. They are ready now, and the update leaves them off. Switch them on when you want them.
+- The scheduled tasks of the shop are switched off after an installation. Renewal orders for offline payment methods need the task "EasyCommerce: Reconcile overdue subscriptions". Publish it under System > Scheduled Tasks.
+- The sender from Settings > General is used for shop mails only when you switch on "Use this sender for the mails of the shop".
+- Download files are no longer open to the public. On nginx add this rule: `location ^~ /media/easycommerce/downloads/ { deny all; }`
+- Stripe: add the events `payment_intent.amount_capturable_updated`, `payment_intent.canceled` and `setup_intent.succeeded` to your webhook endpoint.
+- PayPal: add the event `PAYMENT.AUTHORIZATION.VOIDED` to your webhook.
+- The options of the tax screen work since this version. The update sets them to what your shop did before, and it switches Compound and Apply to Shipping off for the rates you have. A country no longer pays the rates of another country in the same zone. A total can differ by one cent, and in countries with state taxes the customer has to choose a state.
+- Digital products: the update feed now offers the versions you added in the product. Check that the newest stable version is the one your customers should get.
+- Orders placed without signing in no longer go to an account by themselves when the email is the same, because Joomla does not check a changed account email. Customers add them on My Account > Orders with a code sent to their mailbox. Orders that are in an account today stay there.
+
+### 🚀 Added
+- Links to the EasyCommerce mobile app for Android and iOS on the dashboard
+- A screen to add shipments and tracking numbers to an order
+- Capture and release of authorized Stripe and PayPal payments in the order view
+- Choice of the carrier in a shipping zone, so DHL, FedEx, UPS and Manual Shipping give prices
+- Purchase price field for products and variations, used by the profit reports
+- Sign-up fees, free trials and a fixed number of payments for subscriptions
+- Renewal orders for subscriptions paid with bank transfer, check or cash on delivery
+- Payment link for customers whose renewal has failed
+- Link to the subscription recovery screen
+- Offline payment methods in Create Order
+- Tax Class field for products with variations
+
+### 🐛 Fixed
+- Shoppers see the thank you page after paying with Stripe, PayPal and other gateways
+- Customers who bought as a guest before can order after they have registered, and these orders show in their account at once
+- Guest purchases can be added to an account that already has orders, after a code from the mailbox was entered
+- A guest order can no longer end up in the account of somebody else
+- Stripe and PayPal payments work on servers whose PHP has no certificate list, which is common on Windows
+- The product picture is shown in the cart and the checkout on every address of the shop
+- The payment provider gets the real reason when the shop refuses its message, for example a wrong signing secret
+- Shoppers no longer read technical errors when a payment provider cannot be reached or refuses a card
+- A PayPal payment link still works when it is opened again the next day
+- Purchases of a deleted account can be claimed after a new registration with the same email
+- Imported WooCommerce orders without an account go to a guest customer and never to an account
+- The product page no longer shows invented reviews and sample texts
+- Meta title, description and keywords of a product are used on its page
+- All fields of a product are kept on the first save, and emptied fields stay empty
+- Opening a product no longer saves it by itself, and drafts can be published after an auto-save
+- Duplicate opens a copy of the product
+- Stock of variations is stored as the form shows it, and a sale price of 0 is charged as free
+- Shoppers see why a coupon is refused
+- The checkout lists the shipping prices that the order really gets
+- Postcodes with a star work in shipping zones
+- The tax settings Compound, Apply to Shipping, Postcode, Priority and Prices Include Tax have an effect
+- Manual refunds work after a gateway refund has failed, and Authorize.Net refunds are completed
+- The cart is emptied after a cash on delivery order
+- Customised invoice designs are used for real invoices, and an invoice shows its payment
+- The audit log records changes to orders, customers, coupons and settings on all pages
+- Order counts of customers are updated by every order
+- Subscriptions waiting for their cancellation are ended on servers with MySQL 8
+- Links in mails work when the tasks run from the command line
+- Renewal reminders are sent once for each payment, and they reach customers without an account
+- About 230 messages show their text instead of a technical name, also in the FedEx settings
+- The button in the invoice mail opens the order
+- Links with filters, the Shop link and a change of category set the filters of the open page
+- Refunds made at Stripe are found by the stored invoice on servers with MySQL 8
+- The shop page no longer keeps the browser busy after a move back to the shop
+- Mails show the currency of the order, and shop notices go to the Admin Email
+- Staff with the settings rights can open the settings page
+- Payment and shipping plugins that are switched on or off in the settings change at once, also when the Joomla cache is on
+- Reports show profit without tax and shipping money, complete exports and correct PDF totals
+- The update feed offers versions added in the product
+- Subscriptions made by hand use the currency of the shop, and Square subscriptions can be cancelled
+- The WooCommerce migration takes over all categories, reviews, images and option values, and uses the table prefix of the form
+- Undoing a migration keeps users and products that were there before
+- Account pages have addresses that work after a reload and in bookmarks
+- Shop pages load faster, because the PDF service is asked only when a PDF is made
+
 ## [1.6.0] - 2026-12-15
 
 ### 🐛 Fixed
