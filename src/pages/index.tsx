@@ -25,7 +25,7 @@ function HomepageHeader() {
             Setup, configuration, day-to-day operations, and developer
             references for Shondalai’s Joomla and WordPress extensions.
           </p>
-          <p className={styles.heroMeta}>15 active documentation areas</p>
+          <p className={styles.heroMeta}>16 active documentation areas</p>
         </div>
 
         <div className={styles.heroUtility}>

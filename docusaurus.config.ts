@@ -169,6 +169,15 @@ const config: Config = {
     [
       '@docusaurus/plugin-content-docs',
       {
+        id: 'siteheron',
+        path: 'docs/extensions/siteheron',
+        routeBasePath: 'siteheron',
+        sidebarPath: './sidebars-siteheron.ts',
+      },
+    ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
         id: 'quillthreads',
         path: 'docs/extensions/quillthreads',
         routeBasePath: 'quillthreads',
@@ -288,6 +297,10 @@ const config: Config = {
             to: '/easycommerce/overview',
           },
           {
+            from: '/siteheron',
+            to: '/siteheron/overview',
+          },
+          {
             from: '/quillthreads',
             to: '/quillthreads/overview',
           },
@@ -353,6 +366,7 @@ const config: Config = {
           'community-quotes',
           'rewardify',
           'easycommerce',
+          'siteheron',
           'quillthreads',
           'templates',
           'general',
@@ -373,7 +387,7 @@ const config: Config = {
       },
       {
         name: 'keywords',
-        content: 'Shondalai, Joomla extensions, WordPress, VidyaLMS, EasyForms, EasyCommerce, Community Surveys, CjForum, Sociable, documentation',
+        content: 'Shondalai, Joomla extensions, WordPress, VidyaLMS, EasyForms, EasyCommerce, SiteHeron, Community Surveys, CjForum, Sociable, documentation',
       },
     ],
     colorMode: {
@@ -465,6 +479,12 @@ const config: Config = {
             {
               type: 'doc',
               docId: 'overview',
+              docsPluginId: 'siteheron',
+              label: 'SiteHeron',
+            },
+            {
+              type: 'doc',
+              docId: 'overview',
               docsPluginId: 'quillthreads',
               label: 'QuillThreads',
             },
@@ -522,6 +542,10 @@ const config: Config = {
             {
               label: 'EasyCommerce',
               to: '/easycommerce/overview',
+            },
+            {
+              label: 'SiteHeron',
+              to: '/siteheron/overview',
             },
             {
               label: 'Community Surveys',
