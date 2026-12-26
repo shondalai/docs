@@ -50,6 +50,8 @@ While an attempt is **submitted**, its pass/fail outcome is deliberately left bl
 
 ## 3. The grading queue
 
+<WatchVideo items="CQ25" />
+
 The admin **Grading** area is the inbox for everything awaiting a mark. It has two tabs:
 
 - **Quiz responses** - individual answers from exams and quizzes that need marking.
@@ -83,6 +85,8 @@ Enter a score (or fill in the rubric), add any feedback, and submit. You can mar
 ---
 
 ## 5. Rubric grading
+
+<WatchVideo items="CQ43" />
 
 A **rubric** marks work against named **criteria** instead of a single gut-feel number, which makes marking more consistent and easier to justify.
 
@@ -130,6 +134,8 @@ Sometimes you discover a problem after learners have already taken an exam: an a
 ---
 
 ## 9. Review-policy settings
+
+<WatchVideo items="CQ27" />
 
 The remaining options on the Scoring tab's **Manual grading & review** section let you record and apply your assessment policy:
 

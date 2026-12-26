@@ -18,6 +18,8 @@ For full installation detail and the complete settings reference, see [Installat
 
 ## Step 1: Install the package
 
+<WatchVideo items="CQ01" />
+
 1. Download `pkg_communityquiz.zip` from your account.
 2. In the Joomla administrator, go to **System → Install → Extensions**.
 3. Drag the package onto the **Upload Package File** tab.
@@ -103,6 +105,8 @@ Learners reach your quizzes through a Joomla menu item.
 ---
 
 ## Step 9: Take it as a learner
+
+<WatchVideo items="CQ04 CQ24" />
 
 1. Open your site in a private/incognito window (or log in as a test user).
 2. Navigate to the menu item you created and open your quiz.

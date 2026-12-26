@@ -16,6 +16,8 @@ This guide explains how to build an online course in Community Quiz — combinin
 
 ## 1. How the course builder works
 
+<WatchVideo items="CQ33 CQ44" />
+
 A course is built across **five tabs** that you can move between freely:
 
 | # | Tab | What you do here |
@@ -35,6 +37,8 @@ The header bar shows the course **title**, a **status** badge (New draft / Draft
 ---
 
 ## 2. Curriculum tab — modules & lessons
+
+<WatchVideo items="CQ34 CQ37" />
 
 Organise your course into **modules** (learning blocks), each holding a list of **lessons**. Drag lessons to reorder them within a module; modules are numbered automatically.
 

@@ -5,15 +5,17 @@ import {useLocation} from '@docusaurus/router';
 import useBaseUrl, {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import Heading from '@theme/Heading';
 import {coursePlaylist, videos, type Video} from '@site/src/data/vidyalms-videos';
+import {quizPlaylist, quizVideos, type QuizVideo} from '@site/src/data/community-quiz-videos';
 
 import styles from './styles.module.css';
 
 const SITE = 'https://docs.shondalai.com';
 
 const publicVideos = videos.filter((video) => video.youtube);
+type Lesson = Video | QuizVideo;
 
-function findVideo(id: string): Video | undefined {
-  return publicVideos.find((video) => video.id === id);
+function findVideo(id: string): Lesson | undefined {
+  return publicVideos.find((video) => video.id === id) ?? quizVideos.find((video) => video.id === id);
 }
 
 function clock(seconds: number): string {
@@ -24,34 +26,54 @@ function minutes(seconds: number): string {
   return `${Math.max(1, Math.round(seconds / 60))} min`;
 }
 
-function kicker(video: Video): string {
+function kicker(video: Lesson): string {
   return video.episode ? `Episode ${video.episode}` : 'Quick answer';
 }
 
-function pageOf(video: Video): string {
-  return `/vidyalms/videos/${video.slug}`;
+function directory(id: string): string {
+  return id.startsWith('CQ') ? 'community-quiz' : 'vidyalms';
 }
 
-function watchUrl(video: Video, start = 0): string {
-  return `https://www.youtube.com/watch?v=${video.youtube}${start ? `&t=${start}s` : ''}`;
+function picture(id: string): string {
+  return `/img/${directory(id)}/videos/${id}.jpg`;
 }
 
-/** The player of one video with its chapters. YouTube is contacted only after the visitor presses play. */
+function pageOf(video: Lesson): string {
+  return `/${directory(video.id)}/videos/${video.slug}`;
+}
+
+function playable(video: Lesson): boolean {
+  return Boolean(video.published && (video.youtube || ('section' in video && video.mp4 && video.vtt)));
+}
+
+function watchUrl(video: Lesson, start = 0): string {
+  if (video.youtube) {
+    return `https://www.youtube.com/watch?v=${video.youtube}${start ? `&t=${start}s` : ''}`;
+  }
+  if ('section' in video && video.mp4) {
+    return video.mp4 + (start ? `#t=${start}` : '');
+  }
+  return pageOf(video);
+}
+
+/** Keep the local poster until the visitor chooses to play the lesson. */
 export function VideoPlayer({id}: {id: string}): ReactNode {
   const video = findVideo(id);
   const {search} = useLocation();
-  const poster = useBaseUrl(`/img/vidyalms/videos/${id}.jpg`);
+  const poster = useBaseUrl(picture(id));
   const stage = useRef<HTMLDivElement>(null);
+  const localPlayer = useRef<HTMLVideoElement>(null);
   const [start, setStart] = useState(0);
-  const [playing, setPlaying] = useState(false);
+  const [playRequest, setPlayRequest] = useState(0);
+  const playing = playRequest > 0;
 
   useEffect(() => {
     const asked = Number.parseInt(new URLSearchParams(search).get('t') ?? '', 10);
-    setPlaying(false);
+    setPlayRequest(0);
     setStart(video && asked > 0 && asked < video.seconds ? asked : 0);
   }, [search, video]);
 
-  if (!video) {
+  if (!video || !playable(video)) {
     return null;
   }
 
@@ -61,20 +83,28 @@ export function VideoPlayer({id}: {id: string}): ReactNode {
     }
     event.preventDefault();
     setStart(from);
-    setPlaying(true);
+    // A second click on the same chapter must restart the YouTube frame too.
+    setPlayRequest((request) => request + 1);
+    if (localPlayer.current) {
+      localPlayer.current.currentTime = from;
+      // Controls remain available if the browser requires a second gesture.
+      void localPlayer.current.play().catch(() => {});
+    }
     stage.current?.scrollIntoView({block: 'nearest'});
   };
 
-  const embed = `https://www.youtube-nocookie.com/embed/${video.youtube}`;
+  const direct = !video.youtube && 'section' in video ? video : undefined;
+  const embed = video.youtube ? `https://www.youtube-nocookie.com/embed/${video.youtube}` : undefined;
+  const captions = 'section' in video ? '' : '&cc_load_policy=1';
   const data = {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name: video.title,
     description: video.summary,
-    thumbnailUrl: `${SITE}/img/vidyalms/videos/${id}.jpg`,
+    thumbnailUrl: SITE + picture(id),
     uploadDate: video.published,
     duration: `PT${Math.floor(video.seconds / 60)}M${video.seconds % 60}S`,
-    embedUrl: embed,
+    ...(direct ? {contentUrl: direct.mp4} : {embedUrl: embed}),
   };
 
   return (
@@ -83,11 +113,25 @@ export function VideoPlayer({id}: {id: string}): ReactNode {
         <script type="application/ld+json">{JSON.stringify(data)}</script>
       </Head>
       <div className={styles.stage} ref={stage}>
-        {playing ? (
-          <iframe
-            key={start}
+        {playing && direct ? (
+          <video
+            ref={localPlayer}
+            key={direct.mp4}
             className={styles.frame}
-            src={`${embed}?autoplay=1&rel=0&cc_load_policy=1&start=${start}`}
+            controls
+            playsInline
+            autoPlay
+            aria-label={video.title}
+            crossOrigin="anonymous"
+            src={direct.mp4}
+            onLoadedMetadata={(event) => { event.currentTarget.currentTime = start; }}>
+            <track kind="captions" srcLang="en" label="English" src={direct.vtt} />
+          </video>
+        ) : playing ? (
+          <iframe
+            key={playRequest}
+            className={styles.frame}
+            src={`${embed}?autoplay=1&rel=0${captions}&start=${start}`}
             title={video.title}
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             referrerPolicy="strict-origin-when-cross-origin"
@@ -104,7 +148,8 @@ export function VideoPlayer({id}: {id: string}): ReactNode {
         )}
       </div>
       <p className={styles.note}>
-        The video plays from YouTube, with captions. <Link href={watchUrl(video)}>Watch on YouTube</Link>
+        {'section' in video ? 'Choose a chapter to play from that point.' : 'The video plays from YouTube, with captions.'}{' '}
+        <Link href={watchUrl(video)}>{direct ? 'Open the video file' : 'Watch on YouTube'}</Link>
       </p>
       {video.chapters.length > 0 && (
         <ol className={styles.chapters} aria-label="Chapters">
@@ -125,7 +170,7 @@ export function VideoPlayer({id}: {id: string}): ReactNode {
   );
 }
 
-function VideoRows({list}: {list: Video[]}): ReactNode {
+function VideoRows({list}: {list: Lesson[]}): ReactNode {
   const {withBaseUrl} = useBaseUrlUtils();
 
   return (
@@ -133,9 +178,9 @@ function VideoRows({list}: {list: Video[]}): ReactNode {
       {list.map((video) => (
         <li key={video.id}>
           <Link className={styles.row} to={pageOf(video)}>
-            <img src={withBaseUrl(`/img/vidyalms/videos/${video.id}.jpg`)} alt="" width={1280} height={720} loading="lazy" />
+            <img src={withBaseUrl(picture(video.id))} alt="" width={1280} height={720} loading="lazy" />
             <span className={styles.rowText}>
-              <span className={styles.meta}>{`${kicker(video)}, ${minutes(video.seconds)}`}</span>
+              <span className={styles.meta}>{kicker(video)}, {playable(video) ? minutes(video.seconds) : 'Transcript'}</span>
               <strong>{video.name}</strong>
               <span>{video.summary}</span>
             </span>
@@ -147,20 +192,31 @@ function VideoRows({list}: {list: Video[]}): ReactNode {
 }
 
 /** The whole course on one page. */
-export function VideoCourse(): ReactNode {
-  const parts: Array<[string, string, Video[]]> = [
+export function VideoCourse({course}: {course?: 'community-quiz'}): ReactNode {
+  const quiz = course === 'community-quiz';
+  const parts: Array<[string, string, Lesson[]]> = quiz
+    ? [...new Set(quizVideos.map((v) => v.section))].map((section, i) => [
+        section, `topic-${i + 1}`, quizVideos.filter((v) => v.section === section),
+      ])
+    : [
     ['Part 1: Run your academy with the Free edition', 'part-1', publicVideos.filter((v) => v.episode && v.part === 1)],
     ['Part 2: Do more with Pro', 'part-2', publicVideos.filter((v) => v.episode && v.part === 2)],
     ['Quick answers', 'quick-answers', publicVideos.filter((v) => !v.episode)],
   ];
-  const first = publicVideos.find((video) => video.episode === 1);
+  const first = (quiz ? quizVideos : publicVideos).find((video) => video.episode === 1);
+  const playlist = quiz ? quizPlaylist : coursePlaylist;
 
   return (
     <>
       <p className={styles.actions}>
         {first && <Link className={styles.start} to={pageOf(first)}>Start with episode 1</Link>}
-        <Link href={coursePlaylist}>Open the playlist on YouTube</Link>
+        {playlist && <Link href={playlist}>Open the playlist on YouTube</Link>}
       </p>
+      {quiz && (
+        <nav className={styles.topics} aria-label="Course topics">
+          {parts.map(([title, anchor]) => <a key={anchor} href={`#${anchor}`}>{title}</a>)}
+        </nav>
+      )}
       {parts.map(([title, anchor, list]) => list.length > 0 && (
         <section key={anchor} aria-labelledby={anchor}>
           <Heading as="h2" id={anchor}>{title}</Heading>
@@ -182,7 +238,7 @@ export function WatchVideo({items}: {items: string}): ReactNode {
     }
     const index = number ? Number(number) - 1 : -1;
     const chapters = video.chapters.filter((chapter) => chapter.start > 0);
-    const chapter = chapters[index];
+    const chapter = playable(video) ? chapters[index] : undefined;
     const end = chapters[index + 1]?.start ?? video.recap ?? video.seconds;
     return [{video, chapter, length: chapter ? end - chapter.start : video.seconds}];
   });
@@ -195,9 +251,9 @@ export function WatchVideo({items}: {items: string}): ReactNode {
     <aside className={styles.watch} aria-label="Videos about this guide">
       {picks.map(({video, chapter, length}) => (
         <Link key={video.id + (chapter?.start ?? 0)} className={styles.pick} to={`${pageOf(video)}${chapter ? `?t=${chapter.start}` : ''}`}>
-          <img src={withBaseUrl(`/img/vidyalms/videos/${video.id}.jpg`)} alt="" width={1280} height={720} loading="lazy" />
+          <img src={withBaseUrl(picture(video.id))} alt="" width={1280} height={720} loading="lazy" />
           <span className={styles.rowText}>
-            <span className={styles.meta}>{`Watch, ${minutes(length)}`}</span>
+            <span className={styles.meta}>{playable(video) ? `Watch, ${minutes(length)}` : 'Read transcript'}</span>
             <strong>{chapter?.title ?? video.name}</strong>
             <span>{chapter ? `${kicker(video)}: ${video.name}` : kicker(video)}</span>
           </span>

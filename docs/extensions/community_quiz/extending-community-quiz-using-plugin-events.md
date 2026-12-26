@@ -47,6 +47,8 @@ The Smart Search plugin indexes your published quizzes and courses so they appea
 
 ## Privacy and user lifecycle
 
+<WatchVideo items="CQ45" />
+
 Two plugins keep you compliant with Joomla's privacy tools and tidy when accounts change:
 
 - **Privacy - Community Quiz** handles data export and removal requests for a learner's attempts, enrolments, and credentials through Joomla's Privacy component.
@@ -57,6 +59,8 @@ Retention periods for attempts, audit logs, and proctoring media are set in **Se
 ---
 
 ## Scheduled tasks
+
+<WatchVideo items="CQ46" />
 
 The **Task - Community Quiz** plugin plugs into Joomla's task scheduler to run background jobs such as reminders and scheduled reports. Configure these under **System → Scheduled Tasks**, choosing the Community Quiz task types.
 

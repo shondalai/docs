@@ -41,6 +41,8 @@ There are three marking styles, referenced throughout this guide:
 
 ## Choice questions
 
+<WatchVideo items="CQ07" />
+
 ### Single choice (MCQ)
 The learner picks **one** correct option from a list.
 - **Best for:** straightforward knowledge checks with a single right answer.
@@ -84,6 +86,8 @@ A poll with no right answer.
 
 ## Text questions
 
+<WatchVideo items="CQ08" />
+
 ### Fill in the blank
 The learner types a short answer that is matched against your list of accepted answers.
 - **Best for:** key terms, single values, or short facts.
@@ -108,6 +112,8 @@ The learner writes an extended response.
 
 ## Matching questions
 
+<WatchVideo items="CQ09" />
+
 ### Match
 The learner pairs each item on the left with its correct partner on the right.
 - **Best for:** term-to-definition, cause-to-effect, country-to-capital.
@@ -128,6 +134,8 @@ The learner sorts items into labelled buckets.
 ---
 
 ## Interactive questions
+
+<WatchVideo items="CQ10" />
 
 ### Drag-and-drop text
 The learner drags word tokens into blanks in a sentence.
@@ -158,6 +166,8 @@ The learner chooses from dropdown menus embedded in a passage.
 
 ## Numeric questions
 
+<WatchVideo items="CQ11" />
+
 ### Numeric
 The learner enters a number, checked against your answer within a tolerance.
 - **Best for:** calculations and measurements (with an optional unit label).
@@ -173,6 +183,8 @@ The learner solves a formula whose numbers are **randomised for each attempt**.
 
 ## Code questions
 
+<WatchVideo items="CQ12" />
+
 ### Code
 The learner writes code in a syntax-highlighted editor.
 - **Best for:** programming practice (JavaScript, Python, Java, and more).
@@ -187,6 +199,8 @@ The learner writes a SQL query against a described schema.
 
 ## Media questions
 
+<WatchVideo items="CQ13" />
+
 ### File upload
 The learner uploads one or more files.
 - **Best for:** worked solutions, documents, designs, or projects.
@@ -200,6 +214,8 @@ The learner records a spoken response in the browser.
 ---
 
 ## Specialised questions
+
+<WatchVideo items="CQ14 CQ15" />
 
 ### Assertion–Reason
 The learner reads two statements (an assertion and a reason) and judges their relationship.

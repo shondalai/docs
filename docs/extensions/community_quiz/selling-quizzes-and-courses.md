@@ -18,6 +18,8 @@ Community Quiz does not run its own checkout, payments, or invoices. Instead it 
 
 ## 1. How it fits together
 
+<WatchVideo items="CQ39" />
+
 ```
 You price a quiz/course  →  It is listed as an EasyCommerce product
    →  A learner buys it through EasyCommerce checkout

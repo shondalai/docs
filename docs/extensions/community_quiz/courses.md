@@ -61,6 +61,8 @@ The call to action adapts to the learner:
 
 ## 3. Enrolling
 
+<WatchVideo items="CQ35" />
+
 How a learner joins depends on the course's **access model** (set on the Course Builder's Enrollment tab):
 
 | Access model | How enrolment works |
@@ -88,6 +90,8 @@ If a course has **prerequisites**, a learner must finish the required course (or
 
 ## 4. The lesson player
 
+<WatchVideo items="CQ38" />
+
 Lessons open in a **focused, full-screen player**: the lesson content fills the screen, with the course curriculum in a sidebar so learners always know where they are. The sidebar shows each module and lesson with an icon, its duration, a lock symbol where a lesson is not yet available, and a tick once it is done. A progress bar at the top tracks overall completion.
 
 ### Lesson types
@@ -113,6 +117,8 @@ If you enabled **content drip**, lessons unlock over time instead of all at once
 ---
 
 ## 5. Progress and completion
+
+<WatchVideo items="CQ36" />
 
 Community Quiz records progress as learners go: each completed lesson is stored, and the course shows a rolling **percentage complete**. By default every lesson counts, but you can mark some lessons as optional so they do not count towards completion.
 
@@ -147,6 +153,8 @@ This is why the Course Builder asks you to **publish a new version** to change a
 ---
 
 ## 8. Managing enrolments (admin)
+
+<WatchVideo items="CQ32" />
 
 The admin enrolment tools let you run the programme, not just watch it. You can:
 

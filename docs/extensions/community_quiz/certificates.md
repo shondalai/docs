@@ -40,6 +40,8 @@ Each credential gets a unique **credential ID** (for example `CQ-2026-00064`), a
 
 ## 2. Turning certificates on
 
+<WatchVideo items="CQ28" />
+
 You enable certificates per quiz or per course, not globally.
 
 - **For a quiz or exam:** open the **Certificate tab** in the [Quiz Builder](./quiz-builder.md#7-certificate-tab--rewarding-a-pass) and turn on **Issue a certificate for this exam**.
@@ -67,6 +69,8 @@ A course issues its certificate when the learner's enrolment is marked **complet
 ---
 
 ## 3. Designing the certificate (Template Designer)
+
+<WatchVideo items="CQ29" />
 
 The look of every certificate comes from a **credential template**. You can reuse one template across many quizzes and courses, or design a different one for each. To edit a design, open the **Template Designer** (the **Open template designer** / **Edit this template** button on the Certificate tab, or the **Certificate Templates** area in the admin).
 

@@ -8,6 +8,8 @@ sidebar_label: Overview
 
 **Build, deliver, grade, and certify professional assessments and online courses on your Joomla! website.**
 
+Follow the [Community Quiz video course](./videos/index.md) from a [first published quiz](./videos/first-published-quiz.md) to a [launch rehearsal](./videos/launch-rehearsal.md). Each of the 48 episodes includes a transcript and links to the guides for that task.
+
 Community Quiz is a complete assessment and learning platform for Joomla 6. It combines a powerful exam builder, an online course system, automatic and human grading, verifiable certificates, and built-in selling through EasyCommerce. From a quick classroom quiz to a high-stakes certification or a full online course, Community Quiz handles the structure, scoring, security, and credentials so you can focus on your content.
 
 ---

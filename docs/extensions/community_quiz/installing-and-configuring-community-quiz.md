@@ -49,6 +49,8 @@ The PHP image library (GD) is recommended so certificate backgrounds render full
 
 ## Installation
 
+<WatchVideo items="CQ02" />
+
 1. Download `pkg_communityquiz.zip` from your account.
 2. In the administrator, go to **System → Install → Extensions**.
 3. Drag the package onto the **Upload Package File** tab (or browse to it).
@@ -81,6 +83,8 @@ Everything happens inside this app; you rarely return to Joomla's classic list v
 
 ## Settings
 
+<WatchVideo items="CQ05" />
+
 All component options live in the **Settings** area of the app (stored internally and edited through the SPA), **not** in Joomla's component **Options** button. The Options button holds only the access-control rules.
 
 Settings are organised into groups:
@@ -105,6 +109,8 @@ Settings are organised into groups:
 ---
 
 ## Permissions and roles
+
+<WatchVideo items="CQ03" />
 
 Community Quiz combines Joomla's standard access control with a set of specialised roles.
 
@@ -148,6 +154,8 @@ Community Quiz uses Joomla's own category system, so categories behave exactly a
 
 ## Site menu items
 
+<WatchVideo items="CQ06" />
+
 Create menu items so learners can reach your content. Under **Menus → Add New Menu Item → Community Quiz**, the available types are:
 
 | Menu type | Shows |
@@ -163,6 +171,8 @@ Create menu items so learners can reach your content. Under **Menus → Add New 
 ---
 
 ## Keeping it updated
+
+<WatchVideo items="CQ47" />
 
 With an active license, updates appear under **System → Update → Extensions**, the same as any Joomla extension. Always back up before a major update.
 

@@ -16,6 +16,8 @@ This guide explains how to build a quiz or exam in Community Quiz, what every ta
 
 ## 1. How the builder is organised
 
+<WatchVideo items="CQ01" />
+
 When you open a quiz, the builder is split into **seven tabs** that you work through in order (but you can jump between them freely at any time):
 
 | # | Tab | What you do here |
@@ -58,6 +60,8 @@ When you first create an assessment you choose a few things that set the tone:
 ---
 
 ## 2. Structure tab — sections & questions
+
+<WatchVideo items="CQ16 CQ18" />
 
 This is where you lay out the assessment. It has three columns: an **outline/question palette** on the left, the **section canvas** in the middle, and a **section inspector** (settings) on the right.
 
@@ -116,6 +120,8 @@ The **Advanced** tab holds the section **Weight** (its share of the score, 0–1
 ---
 
 ## 3. Blueprint tab — what the exam must cover
+
+<WatchVideo items="CQ19" />
 
 A **blueprint** is a plan for *what* the exam tests and *how much*. It is **optional** — skip it for simple quizzes. Use it for serious certifications where you want balanced, fair coverage across topics and repeatable exams drawn from banks.
 
@@ -186,6 +192,8 @@ For questions a human marks (essays, file uploads, observations), toggle the wor
 
 ## 5. Delivery tab — when and how learners take it
 
+<WatchVideo items="CQ23 CQ24" />
+
 Controls access, timing, attempts, and the on-screen experience.
 
 ### Schedule & access window
@@ -232,6 +240,8 @@ Use **Add override** to give specific users or groups extra support: **extra tim
 
 ## 6. Integrity tab — keeping exams honest
 
+<WatchVideo items="CQ22" />
+
 Pick a **security posture**; higher levels automatically switch on more protections (they build on each other):
 
 | Posture | Use for | Turns on |
@@ -273,6 +283,8 @@ Sharing & integration toggles: **Open Badge 3.0**, **Add to LinkedIn**, **xAPI s
 
 ## 8. Review & publish tab — going live
 
+<WatchVideo items="CQ06 CQ48" />
+
 ### Readiness checklist
 
 Five checks must pass before publishing (each links to the tab that fixes it):
@@ -304,6 +316,8 @@ Then press **Publish**. The exam becomes live; the readiness ring and status bad
 ---
 
 ## 9. Question Studio — writing a question
+
+<WatchVideo items="CQ17 CQ42" />
 
 When you add or edit a question, the **Question Studio** opens with four tabs and a live preview:
 

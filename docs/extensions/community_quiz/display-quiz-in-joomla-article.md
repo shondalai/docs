@@ -28,6 +28,8 @@ Community Quiz ships a content plugin, **Content - Community Quiz**, that scans 
 
 ## Inserting a quiz
 
+<WatchVideo items="CQ40" />
+
 Add the shortcode anywhere in an article's text:
 
 ```text

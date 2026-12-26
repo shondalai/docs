@@ -100,6 +100,8 @@ Each template can have a version per site language. When an email is sent, Commu
 
 ## Delivery
 
+<WatchVideo items="CQ30" />
+
 Emails are queued and sent through Joomla's mail system by default, which keeps the site responsive when many emails go out at once (for example a result release to a whole cohort). Staff notifications are copied to the admin alert address you set in Settings.
 
 ---

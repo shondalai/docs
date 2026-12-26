@@ -56,6 +56,20 @@ Run this script whenever you update documentation in the EasyForms repository.
 
 The VidyaLMS user guides are maintained directly in this portal. Do not overwrite them with the LMS's technical design documents or older feature plans.
 
+### Community Quiz video course
+
+The index at `/community-quiz/videos` groups 48 episodes by topic. Each page includes its own transcript and links to the written guides. A guide can link to a lesson with `<WatchVideo items="CQ07" />`. The card links to the transcript until public playback is confirmed.
+
+In the shared Joomla workspace, run `node tutorials/publish/docs.mjs` from the `communityquiz` directory to refresh the pages from the final studio inventory. Run it again with `--check` to check for changes without writing. The portal builds independently from the generated Markdown, data and images.
+
+The generator reads `output/communityquiz-studio/youtube.json` when available. Under `videos`, use two-digit episode keys and the platform's actual `id`, `published` date in YYYY-MM-DD format and `privacyStatus`. Leave `playlistId` empty until the playlist is public.
+
+Public YouTube entries take priority. For other episodes, the generator checks `communityquiz/tutorials/publish/lms/work/verified-media.json` for the delivery tool's verified HTTPS video and English caption pair. The player requires both `verified` and `docsCors`, an actual release date and a UTC verification time. When neither source qualifies, readers get the transcript. The video already shows English captions, so the extra track is optional.
+
+The generated pages live in `docs/extensions/community_quiz/videos/`, the chapter data in `src/data/community-quiz-videos.ts` and the local posters in `static/img/community-quiz/videos/`.
+
+Run `npm run typecheck` and `npm run build` from this portal. Confirm that lesson cards, guide links and transcripts work on desktop and mobile. For a public episode, check a chapter jump and confirm that no YouTube request occurs before the visitor starts playback.
+
 ## 🗂️ Project Structure
 
 ```

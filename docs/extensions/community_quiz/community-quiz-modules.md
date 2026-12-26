@@ -32,6 +32,8 @@ Use it on your homepage to highlight your best assessments, or in a category pag
 
 ## Leaderboard
 
+<WatchVideo items="CQ41" />
+
 Shows the top performers, which adds friendly competition and encourages retakes.
 
 | Setting | What it does |

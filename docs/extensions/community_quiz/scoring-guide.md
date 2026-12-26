@@ -64,6 +64,8 @@ There are two ways the system decides each question's worth, chosen with **Point
 
 ## 3. Step two: how answers earn their points (the scoring model)
 
+<WatchVideo items="CQ20" />
+
 This is the heart of scoring, and it lives in the **Scoring model** section of the Scoring tab. There are three settings to understand: **partial credit**, **all-or-nothing**, and **negative marking**.
 
 ### Single-answer vs. multi-part questions
@@ -165,6 +167,8 @@ Anything you do not change here still follows the quiz-wide Scoring tab settings
 
 ## 6. Step three: turning points into a result
 
+<WatchVideo items="CQ21" />
+
 Once points are added up, the Scoring tab decides what that score *means*.
 
 ### Scale and pass mark
@@ -195,6 +199,8 @@ Each band has:
 ---
 
 ## 7. Multiple attempts: which score counts
+
+<WatchVideo items="CQ26" />
 
 If you let learners try more than once (set on the Delivery tab), you choose which attempt's score is the official one. This is the **Retake scoring basis**:
 
@@ -246,6 +252,8 @@ The **Manual grading and review** section of the Scoring tab lets you switch on 
 ---
 
 ## 10. Common mistakes to avoid
+
+<WatchVideo items="CQ31" />
 
 - **Forgetting to set points.** A question worth 0 points contributes nothing to the score. Check the Points field unless you are using "Equal" mode.
 - **Grade bands with gaps or overlaps.** If a percentage falls in no band (or two), the result is ambiguous. Cover 0–100% cleanly.
