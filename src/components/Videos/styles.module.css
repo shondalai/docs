@@ -132,6 +132,57 @@
   background: var(--color-accent-hover);
 }
 
+/* Keep the course colours inside Community Quiz. The other products share these components. */
+:global(.plugin-id-community-quiz) .actions,
+:global(.plugin-id-community-quiz) .topics,
+:global(.plugin-id-community-quiz) .rows {
+  --quiz-blue: #0825d2;
+  --quiz-yellow: #ffdb08;
+  --color-accent: var(--quiz-blue);
+  --color-accent-hover: var(--color-ink);
+}
+
+:global([data-theme='dark'].plugin-id-community-quiz) .actions,
+:global([data-theme='dark'].plugin-id-community-quiz) .topics,
+:global([data-theme='dark'].plugin-id-community-quiz) .rows {
+  --color-accent: var(--quiz-yellow);
+}
+
+:global(.plugin-id-community-quiz) .actions .start.start,
+:global(.plugin-id-community-quiz) .actions .start.start:hover {
+  gap: var(--space-sm);
+  background: var(--quiz-blue);
+  color: #fff;
+}
+
+:global(.plugin-id-community-quiz) .start::before {
+  content: '';
+  border-block: 0.38rem solid transparent;
+  border-inline-start: 0.62rem solid var(--quiz-yellow);
+}
+
+:global(.plugin-id-community-quiz) .start:is(:hover, :focus-visible) {
+  box-shadow: inset 0 -3px var(--quiz-yellow);
+}
+
+:global(.plugin-id-community-quiz) .topics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: var(--space-md);
+  row-gap: 0;
+}
+
+:global(.plugin-id-community-quiz) .topics a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+@media (max-width: 48rem) {
+  :global(.plugin-id-community-quiz) .topics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .rows.rows li {
   margin: 0;
   border-block-end: var(--rule-thin) solid var(--color-rule);
