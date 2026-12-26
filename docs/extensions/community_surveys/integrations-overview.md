@@ -90,6 +90,8 @@ Recent sync logs — one row per event the integration processed. Each row shows
 
 ## Events
 
+<WatchVideo items="CS24" />
+
 Available event names + their meaning:
 
 | Event | Fires when | Adapter sees |

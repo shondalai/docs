@@ -36,6 +36,8 @@ Every question lands with a placeholder title. Click the title on the canvas to 
 
 ### Editing a question
 
+<WatchVideo items="CS36" />
+
 Click any question on the canvas to select it. The right rail flips from palette to **Inspector**, with three sub-tabs:
 
 - **Content** — title, description, options (for choice questions), validation message.
@@ -45,6 +47,8 @@ Click any question on the canvas to select it. The right rail flips from palette
 Changes save as you type (debounced 250ms). There's no Save button for individual edits.
 
 ### Question types
+
+<WatchVideo items="CS08 CS09" />
 
 The palette groups types by purpose:
 
@@ -68,6 +72,8 @@ For deep-dives on individual types, see:
 
 ### Pages
 
+<WatchVideo items="CS06" />
+
 Surveys can be multi-page (one page per "section" with a Next button) or single-page (all questions on one scroll). Choose by adding more pages or keeping just one.
 
 Pages can have:
@@ -80,9 +86,13 @@ Right-click a page chip in the strip for **Rename**, **Duplicate**, **Delete**.
 
 ### Answer presets
 
+<WatchVideo items="CS35" />
+
 If you have a recurring answer set (e.g. a 5-point agreement scale), define it once in the **Presets** page (left rail) then click **Use preset** on any choice-style question. The preset's labels populate immediately, including translations if you've defined them.
 
 ### AI authoring (optional)
+
+<WatchVideo items="CS31" />
 
 When your site is connected to a shondalai.com account and AI features are enabled, the builder offers:
 
@@ -91,7 +101,7 @@ When your site is connected to a shondalai.com account and AI features are enabl
 - **Build grid with AI** (per grid question) — AI fills in rows + columns based on the title.
 - **Translate with AI** (Translations tab) — bulk-translate every untranslated string.
 
-See [AI features](./ai-features.md) for the credit model and setup.
+Check the [AI settings](./settings-reference.md#ai) for the shared connection and available credits.
 
 ---
 

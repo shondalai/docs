@@ -7,6 +7,8 @@ sidebar_position: 84
 
 # AcyMailing Integration
 
+<WatchVideo items="CS25" />
+
 Subscribe survey respondents to an AcyMailing list when they complete a survey. Joomla-native — no HTTP layer, no API keys.
 
 This replaces the legacy `plg_acymailing_surveys` plugin's audience flow. Existing audience plugins (where you embed a survey *into* an AcyMailing newsletter) still work; this integration adds the inverse direction (pull respondents *into* AcyMailing).

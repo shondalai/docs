@@ -93,6 +93,8 @@ Three flavours of placeholder:
 
 ## Live preview
 
+<WatchVideo items="CS22" />
+
 The preview iframe renders the template through the actual TemplateRenderer the server uses at send time. What you see is exactly what gets sent.
 
 The preview uses **example values** from each variable's manifest entry — `recipient_name` becomes "Alice Doe", `survey_title` becomes "Your sample survey", `survey_url` becomes a deep-link example. Real sends substitute real values.
@@ -147,6 +149,8 @@ See [Invitations & Campaigns](./invitations-campaigns.md).
 ---
 
 ## Sending logic
+
+<WatchVideo items="CS23" />
 
 Every template goes through the same dispatch pipeline:
 

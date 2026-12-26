@@ -91,6 +91,8 @@ Every rule shares the same condition shape: a tree of AND / OR groups of leaves.
 
 ## Anatomy of a rule
 
+<WatchVideo items="CS12" />
+
 Authored rules persist in this canonical shape:
 
 ```js
@@ -136,6 +138,8 @@ The server is always the source of truth for anything that writes data, so a tam
 ---
 
 ## Rule ordering
+
+<WatchVideo items="CS37" />
 
 Rules are pre-sorted by `sort_order` (lowest first) before evaluation. For jump-style actions (`skipto`, `end`) that target the same source question, **the last matching rule wins**: each match overwrites the previous entry in the engine's jump map. If you want a specific rule to take precedence, give it a higher `sort_order` than the others on that question.
 

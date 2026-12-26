@@ -95,6 +95,8 @@ Categories support:
 
 #### Survey Behavior
 
+<WatchVideo items="CS18" />
+
 | Setting | Description |
 |---------|-------------|
 | **Anonymous Survey** | Don't capture user identity; show confidentiality notice |
@@ -110,6 +112,8 @@ Categories support:
 Community Surveys 7.0 includes 25+ question types organized into categories:
 
 ### Choice Questions
+
+<WatchVideo items="CS07" />
 
 | Type | Description | Use Case |
 |------|-------------|----------|

@@ -1,0 +1,152 @@
+{
+  "format": "shondalai.communitysurveys.survey",
+  "schema_version": 2,
+  "survey": {
+    "title": "Harbour Night | Exit poll",
+    "alias": "harbour-night-exit",
+    "description": "<p>Help us plan the next workshop. Please leave out names and contact details.</p>",
+    "thankyou_message": "<p>Thank you for helping us plan the next Harbour Night.</p>",
+    "anonymous": 1,
+    "private": 0,
+    "unlisted": 1,
+    "fullscreen": 0,
+    "allow_save_resume": 1,
+    "progress_style": "steps",
+    "show_question_numbers": 1,
+    "show_review": 1,
+    "max_responses": 0,
+    "restrictions": "",
+    "restrict_window_days": 0,
+    "language": "*",
+    "thanks_config": {
+      "show_report": false,
+      "show_response_count": false
+    }
+  },
+  "pages": [
+    {
+      "sort_order": 1,
+      "title": "Your visit",
+      "slug": "visit"
+    },
+    {
+      "sort_order": 2,
+      "title": "Next time",
+      "slug": "next-time"
+    }
+  ],
+  "questions": [
+    {
+      "field_key": "format_choice",
+      "type": "radio",
+      "title": "How did you attend?",
+      "page": 1,
+      "sort_order": 1,
+      "mandatory": true,
+      "published": true,
+      "options": [
+        {
+          "option_key": "in_person",
+          "answer_type": "option",
+          "answer_label": "In person",
+          "sort_order": 1
+        },
+        {
+          "option_key": "online",
+          "answer_type": "option",
+          "answer_label": "Online",
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "field_key": "return_choice",
+      "type": "dropdown",
+      "title": "Would you come back?",
+      "page": 1,
+      "sort_order": 2,
+      "mandatory": true,
+      "published": true,
+      "options": [
+        {
+          "option_key": "yes",
+          "answer_type": "option",
+          "answer_label": "Yes",
+          "sort_order": 1
+        },
+        {
+          "option_key": "no",
+          "answer_type": "option",
+          "answer_label": "No",
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "field_key": "recommend",
+      "type": "nps",
+      "title": "How likely are you to recommend Harbour Night?",
+      "page": 2,
+      "sort_order": 3,
+      "mandatory": true,
+      "published": true
+    },
+    {
+      "field_key": "change_one",
+      "type": "long",
+      "title": "What should we change first?",
+      "page": 2,
+      "sort_order": 4,
+      "mandatory": false,
+      "published": true
+    }
+  ],
+  "rules": [
+    {
+      "field_key": "recommend",
+      "name": "Six or below, ask for a change",
+      "sort_order": 1,
+      "published": true,
+      "conditions": {
+        "all": [
+          {
+            "field": "recommend",
+            "op": "<=",
+            "value": "6"
+          }
+        ]
+      },
+      "action_data": {
+        "type": "show",
+        "target": {
+          "kind": "question",
+          "field_key": "change_one"
+        }
+      }
+    },
+    {
+      "field_key": "recommend",
+      "name": "Above six, skip the follow-up",
+      "sort_order": 2,
+      "published": true,
+      "conditions": {
+        "all": [
+          {
+            "field": "recommend",
+            "op": ">",
+            "value": "6"
+          }
+        ]
+      },
+      "action_data": {
+        "type": "hide",
+        "target": {
+          "kind": "question",
+          "field_key": "change_one"
+        }
+      }
+    }
+  ],
+  "locales": [],
+  "translation_records": []
+}

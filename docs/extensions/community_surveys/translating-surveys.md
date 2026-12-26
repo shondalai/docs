@@ -7,6 +7,8 @@ sidebar_position: 5
 
 ### Introduction
 
+<WatchVideo items="CS30" />
+
 Community Surveys supports multiple languages through a built-in translation feature. So you need not create a separate survey for each language. To start with the translations, you need to fully set up your survey first which includes:
 
 - Your survey title and descriptions

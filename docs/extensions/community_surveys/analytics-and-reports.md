@@ -29,6 +29,8 @@ If your workspace has no surveys yet, the cards section disappears and a "Pick a
 
 ## Overview tab
 
+<WatchVideo items="CS27 CS29" />
+
 The default tab. Five KPI tiles + responses-over-time chart + per-question distribution snapshots.
 
 ### KPIs
@@ -67,6 +69,8 @@ NPS questions get an extra badge with the calculated score.
 ---
 
 ## By Question tab
+
+<WatchVideo items="CS28" />
 
 Drill into one question at a time.
 
@@ -116,6 +120,8 @@ The top of the panel shows the total response count being analysed.
 
 ## Cross-tab tab
 
+<WatchVideo items="CS39" />
+
 Pick two finite-answer questions and see how respondents combined them.
 
 ### Picker
@@ -139,6 +145,8 @@ Below the matrix, a one-line summary: "*42 respondent(s) answered both*".
 ---
 
 ## Responses tab
+
+<WatchVideo items="CS26" />
 
 The raw table.
 
@@ -214,6 +222,8 @@ The CSV export runs in-process; for surveys with 100k+ responses you'll want to 
 ---
 
 ## Tips
+
+<WatchVideo items="CS33" />
 
 - **Range button is per-tab** — the Range setting on Overview doesn't affect the Responses or Segments tabs (those are always all-time).
 - **Cross-tab needs ≥2 finite-answer questions** — if your survey is heavy on free-text, the Cross-tab tab will show "this survey has fewer than two questions with a fixed answer set."

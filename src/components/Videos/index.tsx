@@ -6,6 +6,7 @@ import useBaseUrl, {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import Heading from '@theme/Heading';
 import {coursePlaylist, videos, type Video} from '@site/src/data/vidyalms-videos';
 import {quizPlaylist, quizVideos, type QuizVideo} from '@site/src/data/community-quiz-videos';
+import {surveyPlaylist, surveyVideos} from '@site/src/data/community-surveys-videos';
 
 import styles from './styles.module.css';
 
@@ -13,9 +14,16 @@ const SITE = 'https://docs.shondalai.com';
 
 const publicVideos = videos.filter((video) => video.youtube);
 type Lesson = Video | QuizVideo;
+const courses = {
+  'community-quiz': {videos: quizVideos, playlist: quizPlaylist},
+  'community-surveys': {videos: surveyVideos, playlist: surveyPlaylist},
+};
+const byId = new Map<string, Lesson>(
+  [...publicVideos, ...Object.values(courses).flatMap(({videos}) => videos)].map((video) => [video.id, video]),
+);
 
 function findVideo(id: string): Lesson | undefined {
-  return publicVideos.find((video) => video.id === id) ?? quizVideos.find((video) => video.id === id);
+  return byId.get(id);
 }
 
 function clock(seconds: number): string {
@@ -31,6 +39,7 @@ function kicker(video: Lesson): string {
 }
 
 function directory(id: string): string {
+  if (id.startsWith('CS')) return 'community-surveys';
   return id.startsWith('CQ') ? 'community-quiz' : 'vidyalms';
 }
 
@@ -192,19 +201,19 @@ function VideoRows({list}: {list: Lesson[]}): ReactNode {
 }
 
 /** The whole course on one page. */
-export function VideoCourse({course}: {course?: 'community-quiz'}): ReactNode {
-  const quiz = course === 'community-quiz';
-  const parts: Array<[string, string, Lesson[]]> = quiz
-    ? [...new Set(quizVideos.map((v) => v.section))].map((section, i) => [
-        section, `topic-${i + 1}`, quizVideos.filter((v) => v.section === section),
+export function VideoCourse({course}: {course?: keyof typeof courses}): ReactNode {
+  const selected = course ? courses[course] : undefined;
+  const parts: Array<[string, string, Lesson[]]> = selected
+    ? [...new Set(selected.videos.map((v) => v.section))].map((section, i) => [
+        section, `topic-${i + 1}`, selected.videos.filter((v) => v.section === section),
       ])
     : [
     ['Part 1: Run your academy with the Free edition', 'part-1', publicVideos.filter((v) => v.episode && v.part === 1)],
     ['Part 2: Do more with Pro', 'part-2', publicVideos.filter((v) => v.episode && v.part === 2)],
     ['Quick answers', 'quick-answers', publicVideos.filter((v) => !v.episode)],
   ];
-  const first = (quiz ? quizVideos : publicVideos).find((video) => video.episode === 1);
-  const playlist = quiz ? quizPlaylist : coursePlaylist;
+  const first = (selected?.videos ?? publicVideos).find((video) => video.episode === 1);
+  const playlist = selected ? selected.playlist : coursePlaylist;
 
   return (
     <>
@@ -212,7 +221,7 @@ export function VideoCourse({course}: {course?: 'community-quiz'}): ReactNode {
         {first && <Link className={styles.start} to={pageOf(first)}>Start with episode 1</Link>}
         {playlist && <Link href={playlist}>Open the playlist on YouTube</Link>}
       </p>
-      {quiz && (
+      {selected && (
         <nav className={styles.topics} aria-label="Course topics">
           {parts.map(([title, anchor]) => <a key={anchor} href={`#${anchor}`}>{title}</a>)}
         </nav>

@@ -31,6 +31,8 @@ Before installing, ensure your server meets these requirements:
 
 ## Installation
 
+<WatchVideo items="CS02" />
+
 ### Step 1: Download the Package
 
 1. Log in to your [Shondalai account](https://www.shondalai.com)
@@ -100,6 +102,8 @@ Configure how users access surveys:
 ---
 
 ## Permissions Configuration
+
+<WatchVideo items="CS03" />
 
 Set up who can do what with surveys.
 
@@ -305,6 +309,8 @@ Override component permissions per category:
 ---
 
 ## Creating Menu Items
+
+<WatchVideo items="CS15" />
 
 Set up frontend access to surveys.
 

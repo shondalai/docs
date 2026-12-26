@@ -129,4 +129,6 @@ Submitting an embedded survey lands the visitor on the standard thank-you page â
 
 ## Alternatives
 
+<WatchVideo items="CS16" />
+
 For surveys you want to surface in a sidebar or any fixed template position, the **Survey Form** module (`mod_surveyform`) is a better fit than the content plugin. Use modules for layout, the content plugin for inline narrative placement.

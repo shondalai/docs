@@ -1,0 +1,201 @@
+{
+  "format": "shondalai.communitysurveys.survey",
+  "schema_version": 1,
+  "survey": {
+    "title": "NPS Follow-up (multilingual demo)",
+    "alias": "multilingual-nps",
+    "description": "<p>Three-language NPS that branches by score. Demonstrates locale + translation roundtrip.</p>",
+    "start_message": "<p>Two questions. The form will switch language when you change the site locale.</p>",
+    "thankyou_message": "<p>Thanks — your score helps us focus the next quarter.</p>",
+    "endtext": "",
+    "custom_header": "",
+    "private": 0,
+    "anonymous": 1,
+    "restrictions": "cookie",
+    "progress_style": "bar",
+    "show_question_numbers": 0,
+    "allow_save_resume": 0,
+    "folder": "Demo",
+    "redirect_url": null,
+    "max_responses": 0,
+    "access": 1,
+    "language": "*",
+    "min_duration_seconds": 0,
+    "honeypot_required": 0,
+    "metakey": "nps,multilingual,demo",
+    "metadesc": "Locale-aware NPS with score-driven follow-ups",
+    "metadata": "",
+    "theme_overrides": {},
+    "thanks_config": { "show_report": true }
+  },
+  "theme": null,
+  "category": null,
+  "pages": [
+    { "sort_order": 1, "title": "Quick score", "description": "", "slug": "score"     },
+    { "sort_order": 2, "title": "Tell us why", "description": "", "slug": "follow-up" }
+  ],
+  "questions": [
+    {
+      "field_key": "nps_score",
+      "type": "nps",
+      "title": "How likely are you to recommend us?",
+      "description": "0 = not at all, 10 = absolutely.",
+      "page": 1,
+      "sort_order": 1,
+      "mandatory": true,
+      "published": true
+    },
+    {
+      "field_key": "detractor_reason",
+      "type": "long",
+      "title": "What went wrong?",
+      "description": "Shown only for scores 0–6.",
+      "page": 2,
+      "sort_order": 1,
+      "mandatory": false,
+      "published": true
+    },
+    {
+      "field_key": "passive_focus",
+      "type": "checkbox",
+      "title": "What would push you to a 9 or 10?",
+      "description": "Shown only for scores 7–8.",
+      "page": 2,
+      "sort_order": 2,
+      "mandatory": false,
+      "published": true,
+      "options": [
+        { "option_key": "price",   "answer_type": "option", "answer_label": "Lower price",         "sort_order": 1 },
+        { "option_key": "speed",   "answer_type": "option", "answer_label": "Faster delivery",     "sort_order": 2 },
+        { "option_key": "support", "answer_type": "option", "answer_label": "Better support",     "sort_order": 3 },
+        { "option_key": "feature", "answer_type": "option", "answer_label": "Specific feature",   "sort_order": 4 },
+        { "option_key": "trust",   "answer_type": "option", "answer_label": "Trust signals",      "sort_order": 5 }
+      ]
+    },
+    {
+      "field_key": "promoter_share",
+      "type": "long",
+      "title": "What should we keep doing?",
+      "description": "Shown only for scores 9–10.",
+      "page": 2,
+      "sort_order": 3,
+      "mandatory": false,
+      "published": true
+    }
+  ],
+  "rules": [
+    {
+      "field_key": "nps_score",
+      "name": "Tag detractor + show detractor follow-up",
+      "sort_order": 1,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": "<=", "value": "6" } ] },
+      "action_data": { "type": "tag", "tag": "detractor" }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Show detractor reason",
+      "sort_order": 2,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": "<=", "value": "6" } ] },
+      "action_data": { "type": "show", "target": { "kind": "question", "field_key": "detractor_reason" } }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Hide detractor reason otherwise",
+      "sort_order": 3,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": ">=", "value": "7" } ] },
+      "action_data": { "type": "hide", "target": { "kind": "question", "field_key": "detractor_reason" } }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Show passive follow-up",
+      "sort_order": 4,
+      "published": true,
+      "conditions": {
+        "all": [
+          { "field": "nps_score", "op": ">=", "value": "7" },
+          { "field": "nps_score", "op": "<=", "value": "8" }
+        ]
+      },
+      "action_data": { "type": "show", "target": { "kind": "question", "field_key": "passive_focus" } }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Hide passive follow-up otherwise",
+      "sort_order": 5,
+      "published": true,
+      "conditions": {
+        "any": [
+          { "field": "nps_score", "op": "<=", "value": "6" },
+          { "field": "nps_score", "op": ">=", "value": "9" }
+        ]
+      },
+      "action_data": { "type": "hide", "target": { "kind": "question", "field_key": "passive_focus" } }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Tag promoter + show promoter follow-up",
+      "sort_order": 6,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": ">=", "value": "9" } ] },
+      "action_data": { "type": "tag", "tag": "promoter" }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Show promoter share",
+      "sort_order": 7,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": ">=", "value": "9" } ] },
+      "action_data": { "type": "show", "target": { "kind": "question", "field_key": "promoter_share" } }
+    },
+    {
+      "field_key": "nps_score",
+      "name": "Hide promoter share otherwise",
+      "sort_order": 8,
+      "published": true,
+      "conditions": { "all": [ { "field": "nps_score", "op": "<=", "value": "8" } ] },
+      "action_data": { "type": "hide", "target": { "kind": "question", "field_key": "promoter_share" } }
+    }
+  ],
+  "locales": [
+    { "language": "en-GB", "is_default": true,  "sort_order": 1, "published": true },
+    { "language": "es-ES", "is_default": false, "sort_order": 2, "published": true },
+    { "language": "fr-FR", "is_default": false, "sort_order": 3, "published": true }
+  ],
+  "translations": {
+    "es-ES": {
+      "survey.title":                                "Encuesta NPS (demostración multilingüe)",
+      "survey.description":                          "<p>NPS en tres idiomas con ramas por puntuación.</p>",
+      "survey.start_message":                        "<p>Dos preguntas. El formulario cambia de idioma con el sitio.</p>",
+      "survey.thankyou_message":                     "<p>Gracias — tu puntuación nos ayuda a centrarnos el próximo trimestre.</p>",
+      "question.nps_score.title":                    "¿Qué tan probable es que nos recomiendes?",
+      "question.nps_score.description":              "0 = nada, 10 = totalmente.",
+      "question.detractor_reason.title":             "¿Qué salió mal?",
+      "question.passive_focus.title":                "¿Qué te llevaría a un 9 o 10?",
+      "question.promoter_share.title":               "¿Qué deberíamos seguir haciendo?",
+      "question.passive_focus.option.price":   "Precio más bajo",
+      "question.passive_focus.option.speed":   "Entrega más rápida",
+      "question.passive_focus.option.support": "Mejor atención al cliente",
+      "question.passive_focus.option.feature": "Función específica",
+      "question.passive_focus.option.trust":   "Señales de confianza"
+    },
+    "fr-FR": {
+      "survey.title":                                "Sondage NPS (démo multilingue)",
+      "survey.description":                          "<p>NPS en trois langues, branches selon le score.</p>",
+      "survey.start_message":                        "<p>Deux questions. Le formulaire change de langue avec le site.</p>",
+      "survey.thankyou_message":                     "<p>Merci — votre note nous aide à orienter le prochain trimestre.</p>",
+      "question.nps_score.title":                    "Quelle est la probabilité que vous nous recommandiez ?",
+      "question.nps_score.description":              "0 = pas du tout, 10 = absolument.",
+      "question.detractor_reason.title":             "Qu'est-ce qui n'a pas fonctionné ?",
+      "question.passive_focus.title":                "Qu'est-ce qui vous ferait passer à 9 ou 10 ?",
+      "question.promoter_share.title":               "Qu'est-ce qu'on devrait continuer à faire ?",
+      "question.passive_focus.option.price":   "Prix plus bas",
+      "question.passive_focus.option.speed":   "Livraison plus rapide",
+      "question.passive_focus.option.support": "Meilleur support",
+      "question.passive_focus.option.feature": "Fonction spécifique",
+      "question.passive_focus.option.trust":   "Signaux de confiance"
+    }
+  }
+}

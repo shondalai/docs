@@ -7,6 +7,8 @@ sidebar_position: 2
 
 # Quick Start Guide
 
+<WatchVideo items="CS01" />
+
 Build your first survey in 10 minutes. By the end you'll have a published survey collecting real responses.
 
 This guide assumes Community Surveys is already installed. If not, do that first via [Installation & Configuration](./installing-and-configuring-community-surveys.md).
@@ -62,6 +64,8 @@ If none of the themes feel right, you can create your own in **Themes** (left ra
 
 ## 6. Publish
 
+<WatchVideo items="CS40" />
+
 Click **Publish** in the top-right of the builder. The survey moves to the **Live** state and a public URL appears. Two ways to share it:
 
 - **Public link** — copy from the Publish dialog; open in any browser.
@@ -94,6 +98,8 @@ Each invited recipient gets a unique survey URL. From the campaign detail you ca
 
 ## What's next?
 
+<WatchVideo items="CS34" />
+
 You've built and shipped a survey. From here, branch into whichever feature matters most:
 
 - **Conditional logic** — show/hide questions or skip pages based on earlier answers. See [Conditional rules](./conditional-rules-explained.md).
@@ -101,6 +107,6 @@ You've built and shipped a survey. From here, branch into whichever feature matt
 - **Branding** — customise themes site-wide. See [Themes & customisation](./themes-and-customization.md).
 - **Email templates** — rewrite invitation / reminder / receipt emails to match your voice. See [Email templates](./email-templates.md).
 - **Integrations** — pipe responses into Slack, Google Sheets, Webhooks, AcyMailing. See [Integrations overview](./integrations-overview.md).
-- **AI authoring** — let AI draft survey questions for you. See [AI features](./ai-features.md).
+- **AI authoring** — [review a proposed survey](./videos/ai-question-drafts.md) and choose which questions to add.
 
 If you get stuck, the [FAQs](./community-surveys-faqs.md) cover the common questions.

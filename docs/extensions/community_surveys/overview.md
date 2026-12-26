@@ -9,6 +9,12 @@ sidebar_position: 0
 
 A complete survey platform for Joomla. Build surveys with 30+ question types, distribute them by link or email campaign, collect responses, and analyse the results — all from a single admin workspace inside your Joomla install.
 
+## Prefer to watch?
+
+Start with a [two-page exit poll](./videos/first-exit-poll.md) or browse all 40 lessons in the [Community Surveys video course](./videos/index.md). See how to [test a conditional follow-up](./videos/conditional-follow-up.md), [compare reports by language](./videos/advanced-reporting.md) or [rehearse a launch at phone width](./videos/mobile-launch.md). Each lesson has chapters, captions, a transcript and links to the written guides.
+
+<WatchVideo items="CS01" />
+
 Community Surveys 8 runs in Joomla’s `administrator` area and stores survey responses in your database. Integrations are configured in Joomla and can send survey data to connected services.
 
 ## What you can do with it

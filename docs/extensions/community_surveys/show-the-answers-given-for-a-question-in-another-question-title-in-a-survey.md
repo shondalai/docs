@@ -5,6 +5,8 @@ sidebar_label: Show the answers given for a question in another question title i
 sidebar_position: 8
 ---
 
+<WatchVideo items="CS10" />
+
 Community Surveys has a built-in feature to show answers given for a particular question in another question title. For example, you would like to ask question:
 
 ***Which city would you like to go to for your next vacation?***

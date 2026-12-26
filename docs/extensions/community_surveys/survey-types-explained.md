@@ -9,6 +9,8 @@ Each survey is classified as either Anonymous or Non-anonymous. You can choose t
 
 ## Anonymous Survey
 
+<WatchVideo items="CS19" />
+
 In an anonymous survey, the response record omits the respondent’s Joomla account ID and IP address. The survey still saves the answers people give, including names, email addresses and identifying details in free text.
 
 ## Onymous Survey
@@ -18,5 +20,7 @@ A non-anonymous survey is something that allows you as a survey administrator to
 Please note that an INFORMATION DISCLOSURE notice is displayed that will let the respondents know about the survey type before they respond to the survey.
 
 ## Private Survey
+
+<WatchVideo items="CS14" />
 
 Private surveys are hidden from the front-end surveys listings on the Surveys Listing menu item. The surveys can be accessed only using Unique Survey URLs and Global Survey URLs. Those URLs can be created/accessed under the Invite page of the survey.

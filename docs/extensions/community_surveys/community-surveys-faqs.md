@@ -104,6 +104,8 @@ Permission levels in order of priority:
 
 ## Response Limits & Restrictions
 
+<WatchVideo items="CS17 CS38" />
+
 ### How do I prevent duplicate responses?
 
 Multiple methods are available when creating/editing a survey:

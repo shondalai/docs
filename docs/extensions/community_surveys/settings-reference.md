@@ -15,6 +15,8 @@ Open via **Settings** in the left rail.
 
 ## General
 
+<WatchVideo items="CS04" />
+
 Workspace defaults that apply across the component.
 
 | Setting | Default | Purpose |
@@ -116,6 +118,8 @@ PDF generation uses Browsershot (Chromium-based) when available, falling back to
 ---
 
 ## AI
+
+<WatchVideo items="CS32" />
 
 Optional AI authoring features. Requires lib_shondalai_core + an active shondalai.com account.
 

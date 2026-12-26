@@ -25,6 +25,8 @@ When you have no campaigns yet, an empty state explains the page and offers a **
 
 ## The campaign concept
 
+<WatchVideo items="CS21" />
+
 A **campaign** is one outreach batch — created when you send invitations to a chosen audience. Each campaign:
 
 - Targets one survey.

@@ -129,6 +129,8 @@ The Joomla access model controls who can *use* a theme. Editing themes always re
 
 ## Per-survey overrides
 
+<WatchVideo items="CS11" />
+
 The Builder's Design tab adds a layer on top of the theme:
 
 - **Accent override** — replace the theme's accent for this one survey.

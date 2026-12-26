@@ -41,6 +41,8 @@ You can edit any contact later by clicking its row.
 
 ## Importing from CSV
 
+<WatchVideo items="CS20" />
+
 Click **Import** in the toolbar.
 
 Two ways to provide the CSV:

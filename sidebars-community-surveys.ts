@@ -1,8 +1,19 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
+import {surveyVideos} from './src/data/community-surveys-videos';
 
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
     'overview',
+    {
+      type: 'category',
+      label: 'Video course',
+      link: {type: 'doc', id: 'videos/index'},
+      items: [...new Set(surveyVideos.map((video) => video.section))].map((section) => ({
+        type: 'category' as const,
+        label: section,
+        items: surveyVideos.filter((video) => video.section === section).map((video) => 'videos/' + video.slug),
+      })),
+    },
 
     {
       type: 'category',

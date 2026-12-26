@@ -99,6 +99,8 @@ The integration framework already covers "push respondent to external destinatio
 
 ## Tag response
 
+<WatchVideo items="CS13" />
+
 Apply a string tag to the response when the rule matches. Tags surface in Analytics filters, the response inspector, and the CSV export.
 
 ### Authoring

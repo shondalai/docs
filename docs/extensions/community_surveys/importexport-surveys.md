@@ -11,6 +11,8 @@ Community Surveys allows you to export complete surveys for backup, migration, o
 
 ## Overview
 
+<WatchVideo items="CS05" />
+
 The import/export feature allows you to:
 
 - **Backup surveys** — Create portable copies of your surveys
