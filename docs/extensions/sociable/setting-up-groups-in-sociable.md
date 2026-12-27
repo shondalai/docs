@@ -264,5 +264,5 @@ Display groups anywhere on your site using the **Sociable Groups Module**:
 ## Next Steps
 
 - [Activity Streams](setting-up-activity-streams-system-for-sociable) - Configure post settings
-- [Events](setting-up-events-in-sociable) - Set up group events
-- [Notifications](setting-up-notifications-in-sociable) - Configure group notifications
+- [Event settings](./getting-started-guide-for-sociable.md#event-settings) - Enable event creation, invitations and RSVPs
+- [Notification settings](./getting-started-guide-for-sociable.md#notification-settings) - Configure email and in-app notifications

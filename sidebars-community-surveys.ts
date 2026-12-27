@@ -132,6 +132,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'community-surveys-faqs',
         'community-surveys-changelog',
+        'archived/community-surveys-changelog-legacy',
       ],
     },
   ],
