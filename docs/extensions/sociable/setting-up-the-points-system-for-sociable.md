@@ -9,6 +9,8 @@ sidebar_position: 5
 
 Sociable includes a powerful gamification system that rewards users with points for their activities. Points motivate engagement, acknowledge contributions, and can be used for leaderboards and achievement tracking.
 
+<WatchVideo items="SC21 SC20/5" />
+
 ## Points Settings Configuration
 
 Configure points in **Components → Sociable → Settings → Gamification**:

@@ -9,6 +9,8 @@ sidebar_position: 8
 
 Sociable provides built-in OAuth authentication for Google, Facebook, and Apple. Users can log in with their social accounts without creating separate passwords.
 
+<WatchVideo items="SC05/6" />
+
 ## Supported Providers
 
 | Provider | Status | Notes |

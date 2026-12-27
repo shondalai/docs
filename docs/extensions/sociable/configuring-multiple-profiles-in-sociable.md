@@ -9,6 +9,8 @@ sidebar_position: 2
 
 Sociable provides a flexible profile system that supports different profile types for different user groups. Each profile type can have its own set of custom fields, allowing you to collect different information from different types of users (e.g., Teachers vs. Students, Buyers vs. Sellers).
 
+<WatchVideo items="SC06 SC07 SC08" />
+
 ## Profile Features
 
 Each user profile in Sociable includes:
