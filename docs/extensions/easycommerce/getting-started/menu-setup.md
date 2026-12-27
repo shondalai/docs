@@ -7,6 +7,8 @@ sidebar_position: 3
 
 Create the Joomla menu items that expose the EasyCommerce storefront.
 
+<WatchVideo items="EC01/5" />
+
 ## Available Menu Item Types
 
 EasyCommerce ships these menu item types under the **EasyCommerce** group:

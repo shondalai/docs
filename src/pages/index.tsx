@@ -25,7 +25,7 @@ function HomepageHeader() {
             Setup, configuration, day-to-day operations, and developer
             references for Shondalai’s Joomla and WordPress extensions.
           </p>
-          <p className={styles.heroMeta}>15 active documentation areas</p>
+          <p className={styles.heroMeta}>16 active documentation areas</p>
         </div>
 
         <div className={styles.heroUtility}>
@@ -53,6 +53,7 @@ function HomepageHeader() {
             <Link to="/cjforum/videos">CjForum video course</Link>
             <Link to="/community-quiz/videos">Community Quiz video course</Link>
             <Link to="/community-surveys/videos">Community Surveys video course</Link>
+            <Link to="/easycommerce/videos">EasyCommerce video course</Link>
             <Link to="/general/frequently-asked-questions">Common questions</Link>
             <Link to="/sociable/sociable-sdk-developer-guide">Developer guides</Link>
           </nav>

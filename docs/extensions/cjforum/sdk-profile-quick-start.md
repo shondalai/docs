@@ -499,5 +499,5 @@ try {
 | `getUserStats()` | Get user statistics |
 | `prefetchProfiles()` | Batch load profiles |
 
-See the [Complete Integration Guide](sdk-integration-guide#profile-system-api) for full API reference.
+See the [Profile System API](./sdk-integration-guide.md#profile-system-api) for the full reference.
 

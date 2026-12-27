@@ -6,6 +6,8 @@ sidebar_label: Automation and integrations
 
 An integration can react to EasyCommerce activity without replacing checkout or editing the component. Common examples include sending paid orders to an accounting system, updating CRM contacts, granting access to a course, and synchronizing product data.
 
+<WatchVideo items="ECS3/2" />
+
 Use an `easycommerce` plugin for commerce events and a Joomla `task` plugin for work that runs in the background. Keep remote API calls in an injected service so they can be tested independently. The [quickstart](./getting-started.md) explains how to install and register the plugin; the [event reference](./event-reference.md) lists the available event classes and their payloads.
 
 ## Pick the event that represents the business fact

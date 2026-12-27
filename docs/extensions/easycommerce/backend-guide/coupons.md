@@ -9,6 +9,8 @@ sidebar_position: 6
 
 Create and manage discount codes.
 
+<WatchVideo items="EC08/4 ECS5/2" />
+
 ## Coupon List
 
 ### Toolbar

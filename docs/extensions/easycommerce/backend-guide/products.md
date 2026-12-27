@@ -9,6 +9,8 @@ sidebar_position: 3
 
 Manage the product catalog: simple products, variations, digital downloads, subscriptions, grouped sets, and bundles.
 
+<WatchVideo items="EC02/1 EC03/2 EC04" />
+
 ## Product List
 
 The list opens in table view by default. Use the view toggle in the header to switch to grid view.

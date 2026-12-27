@@ -13,6 +13,8 @@ End-user documentation for the Shondalai product suite, including EasyForms and 
 
 VidyaLMS has dedicated guides for Joomla and WordPress at `/vidyalms/overview`. They cover setup, teaching, assessment, organization learning, EasyCommerce/WooCommerce access, communication, AI, reports, and maintenance. The source lives in `docs/extensions/vidyalms/`; see [the VidyaLMS maintenance notes](VIDYALMS-DOCS.md) before updating these guides.
 
+SiteHeron has a [dedicated guide](docs/extensions/siteheron/overview.md) for Joomla, WordPress and the mobile app at `/siteheron/overview`. Use the [source map and release checks](SITEHERON-DOCS.md) when updating it.
+
 ## 🚀 Quick Start
 
 ### Prerequisites

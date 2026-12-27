@@ -344,5 +344,5 @@ Minimal example:
 ## Next Steps
 
 - [Points System](setting-up-the-points-system-for-sociable) - Award points for posting
-- [Notifications](setting-up-notifications-in-sociable) - Configure activity alerts
-- [Moderation](setting-up-moderation-in-sociable) - Advanced content moderation
+- [Notification settings](./getting-started-guide-for-sociable.md#notification-settings) - Choose how members receive alerts
+- [Moderation settings](./getting-started-guide-for-sociable.md#moderation-settings) - Enable reporting and set the auto-hide threshold

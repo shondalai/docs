@@ -7,6 +7,8 @@ sidebar_position: 1
 
 Install EasyCommerce on a Joomla 5 (or later) site.
 
+<WatchVideo items="EC01/1" />
+
 ## Prerequisites
 
 | Requirement  | Minimum Version           |

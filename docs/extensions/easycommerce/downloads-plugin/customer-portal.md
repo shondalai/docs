@@ -9,6 +9,8 @@ sidebar_position: 4
 
 Customers manage their downloads and licenses inside the EasyCommerce **Account** view. The plugin extends that view with two backed APIs: `action=customerLicenses` and `action=customerDownloads`, both gated on the Joomla user matching the EasyCommerce customer record.
 
+<WatchVideo items="EC10/3" />
+
 ## Where customers land
 
 The frontend Account view (`com_easycommerce -> View/Account`) renders a Downloads section once the user has at least one active or expired license. The customer ID is derived from the session, never from input, so a logged-in buyer cannot enumerate other customers' licenses.

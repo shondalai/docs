@@ -11,6 +11,8 @@ Built-in shipping methods provided by `plg_easycommerce_manualshipping`. No carr
 
 The plugin registers carrier code `manualshipping` and is available on every shipping zone (`isAvailableForZone()` returns true unconditionally).
 
+<WatchVideo items="EC05/2" />
+
 ## Available Methods
 
 | Method | Service Code | Best For |

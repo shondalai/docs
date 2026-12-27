@@ -9,6 +9,8 @@ sidebar_position: 5
 
 Inspect customer accounts, lifetime spend, order history, addresses, and subscriptions.
 
+<WatchVideo items="EC08/1" />
+
 ## Customer List
 
 ### Toolbar

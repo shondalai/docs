@@ -9,6 +9,8 @@ sidebar_position: 3
 
 The plugin generates, validates, activates, suspends, and revokes software licenses. All license records live in `#__easycommerce_licenses`, all activation records in `#__easycommerce_license_activations`.
 
+<WatchVideo items="EC10/4" />
+
 ## License key format
 
 Keys are minted by `LicenseService::createLicenseKey()` as:

@@ -11,6 +11,8 @@ Configure the email sender, branding applied to all templates, and per-event not
 
 **Location:** Settings > Emails
 
+<WatchVideo items="EC01/4 EC12/2" />
+
 ## Sender & Branding
 
 | Field | Description |

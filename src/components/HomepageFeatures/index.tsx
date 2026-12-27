@@ -67,8 +67,9 @@ const productGroups: ProductGroup[] = [
   },
   {
     title: 'Tools and design',
-    description: 'Maps, site templates, publishing, and suite-wide references.',
+    description: 'Site maintenance, maps, templates, publishing, and suite-wide references.',
     products: [
+      {code: 'SH', name: 'SiteHeron', description: 'Manage Joomla and WordPress updates, security, backups and mobile access.', to: '/siteheron/overview'},
       {code: 'GPS', name: 'GPS Tools', description: 'Tracks, maps, extensions, profile integration, and developer guides.', to: '/gps-tools/overview'},
       {code: 'TS', name: 'Template Studio', description: 'Templates, site building, Studio pages, configuration, and publishing.', to: '/templates/overview'},
       {code: 'GD', name: 'General guides', description: 'Updates, email templates, shared layouts, debugging, and common questions.', to: '/general/frequently-asked-questions'},

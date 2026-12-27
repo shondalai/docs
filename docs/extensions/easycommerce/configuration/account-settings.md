@@ -11,6 +11,8 @@ Configure customer account creation, account deletion behavior, and privacy / da
 
 **Location:** Settings > Accounts
 
+<WatchVideo items="EC08/2" />
+
 ## Registration
 
 | Field | Description | Default |
