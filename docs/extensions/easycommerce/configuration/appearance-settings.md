@@ -11,6 +11,8 @@ Customize the storefront header copy, layout chrome, and trust badges. The tab i
 
 **Location:** Settings > Appearance
 
+<WatchVideo items="EC01/6 EC04/1" />
+
 ## Header
 
 | Field | Description |

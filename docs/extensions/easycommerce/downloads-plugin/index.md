@@ -11,6 +11,8 @@ Sell Joomla extensions and other software with license key management, domain ac
 
 The plugin is shipped as `plg_easycommerce_downloads` and registers itself with EasyCommerce through the `extensions.plugin` router.
 
+<WatchVideo items="EC10/1" />
+
 ## Features
 
 | Feature | Description |

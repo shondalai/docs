@@ -1,8 +1,19 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
+import {easyCommerceVideos} from './src/data/easycommerce-videos';
 
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
     'overview',
+    {
+      type: 'category',
+      label: 'Video course',
+      link: {type: 'doc', id: 'videos/index'},
+      items: [...new Set(easyCommerceVideos.map((video) => video.section))].map((section) => ({
+        type: 'category' as const,
+        label: section,
+        items: easyCommerceVideos.filter((video) => video.section === section).map((video) => 'videos/' + video.slug),
+      })),
+    },
 
     {
       type: 'category',

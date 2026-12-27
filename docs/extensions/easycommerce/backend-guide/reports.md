@@ -9,6 +9,8 @@ sidebar_position: 9
 
 The Reports screen aggregates store performance across sales, inventory, customers, taxes, and shipping. It is reached from the admin sidebar at **Reports**.
 
+<WatchVideo items="EC11/2 EC11/4" />
+
 ## Date Range
 
 A single date-range selector applies to every tab:

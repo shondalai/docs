@@ -11,6 +11,8 @@ Configure when invoices are generated, how they are numbered, which template ren
 
 **Location:** Settings > Invoices
 
+<WatchVideo items="EC07/6 ECS2/2" />
+
 ## General
 
 | Field | Description | Default |

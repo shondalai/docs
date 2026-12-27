@@ -9,6 +9,8 @@ sidebar_position: 4
 
 Process, refund, and invoice customer orders.
 
+<WatchVideo items="EC07/3 ECS4/2" />
+
 ## Order List
 
 ### Toolbar

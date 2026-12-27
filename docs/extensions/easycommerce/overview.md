@@ -9,6 +9,10 @@ sidebar_position: 1
 
 A complete e-commerce solution for Joomla 5 and 6 with modern React-powered interfaces, multiple payment gateways, real-time shipping rates, subscription management, software licensing, and project milestone billing.
 
+## Prefer to watch?
+
+Build Fernhollow Coffee in the [EasyCommerce video course](videos/index.md). Start with [episode 1](videos/open-your-shop.md) to open a shop on Joomla, or follow the video links in these guides to jump to a specific task.
+
 ## What is EasyCommerce?
 
 EasyCommerce turns Joomla into a full online store. It ships with everything a typical storefront needs already wired together: catalog, cart, checkout, customer accounts, orders, and post-sale operations all share one data model and one admin surface.

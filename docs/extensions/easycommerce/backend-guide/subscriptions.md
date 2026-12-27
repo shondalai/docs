@@ -9,6 +9,8 @@ sidebar_position: 7
 
 Monitor recurring billing, dunning, and lifecycle changes.
 
+<WatchVideo items="EC09/4 EC09/7" />
+
 ## Subscription List
 
 ### Stat Cards

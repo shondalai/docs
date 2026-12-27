@@ -7,6 +7,7 @@ import Heading from '@theme/Heading';
 import {coursePlaylist, videos, type Video} from '@site/src/data/vidyalms-videos';
 import {quizPlaylist, quizVideos, type QuizVideo} from '@site/src/data/community-quiz-videos';
 import {surveyPlaylist, surveyVideos} from '@site/src/data/community-surveys-videos';
+import {easyCommercePlaylist, easyCommerceVideos} from '@site/src/data/easycommerce-videos';
 
 import styles from './styles.module.css';
 
@@ -17,6 +18,7 @@ type Lesson = Video | QuizVideo;
 const courses = {
   'community-quiz': {videos: quizVideos, playlist: quizPlaylist},
   'community-surveys': {videos: surveyVideos, playlist: surveyPlaylist},
+  easycommerce: {videos: easyCommerceVideos, playlist: easyCommercePlaylist},
 };
 const byId = new Map<string, Lesson>(
   [...publicVideos, ...Object.values(courses).flatMap(({videos}) => videos)].map((video) => [video.id, video]),
@@ -35,10 +37,12 @@ function minutes(seconds: number): string {
 }
 
 function kicker(video: Lesson): string {
+  if (video.id.startsWith('ECS')) return `Extra ${video.id.slice(3)}`;
   return video.episode ? `Episode ${video.episode}` : 'Quick answer';
 }
 
 function directory(id: string): string {
+  if (id.startsWith('EC')) return 'easycommerce';
   if (id.startsWith('CS')) return 'community-surveys';
   return id.startsWith('CQ') ? 'community-quiz' : 'vidyalms';
 }
