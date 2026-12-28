@@ -8,6 +8,7 @@ Pairing gives one phone permission to contact one site. Repeat these steps for e
 
 ## Before you begin
 
+- Install SiteHeron from the [App Store](https://apps.apple.com/app/siteheron/id6851019026) or [Google Play](https://play.google.com/store/apps/details?id=com.shondalai.siteheron) before you create the five-minute pairing code.
 - Open the installed SiteHeron dashboard as an authorized administrator. Have your current Joomla or WordPress password ready for the website.
 - Set up a screen lock on the phone. Open **Unlock SiteHeron** and authenticate. If you see the sample workspace, tap **Exit demo** first.
 - Check that the phone can reach the site at its exact HTTPS address, including any installation folder. Connect to the required VPN first for a private site. Set both clocks accurately.

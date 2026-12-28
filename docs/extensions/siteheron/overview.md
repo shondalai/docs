@@ -15,7 +15,7 @@ These guides cover **SiteHeron 0.7.0**. Start on the site if you want to configu
 3. [Pair a phone](mobile/pairing.md) with just the [permissions](getting-started/permissions.md) it needs. To get alerts with the app closed, also [verify your domain](getting-started/license.md) and [enable reminders](mobile/reminders.md).
 4. [Save a full backup](backups/setup.md) and [test recovery](backups/verify.md) before your first maintenance window.
 
-You can use the dashboard without a phone. To see the app without connecting a site, open [Explore sample sites](mobile/tour.md).
+You can use the dashboard without a phone. To try the app before connecting a site, download SiteHeron from the [App Store](https://apps.apple.com/app/siteheron/id6851019026) or [Google Play](https://play.google.com/store/apps/details?id=com.shondalai.siteheron) and tap [Explore sample sites](mobile/tour.md).
 
 ## What would you like to do?
 
