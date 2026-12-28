@@ -9,8 +9,6 @@ Design a recognisable reply message and verify its links and delivery through an
 
 <VideoPlayer id="CF28" />
 
-<img src="/img/cjforum/videos/CF28.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Does the club message take the intended rider to the exact reply?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF28-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A reply lands**

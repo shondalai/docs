@@ -9,8 +9,6 @@ Run a launch rehearsal as a guest, member, limited moderator and administrator, 
 
 <VideoPlayer id="CF52" />
 
-<img src="/img/cjforum/videos/CF52.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Could a first-time visitor find the meeting point while moderators and administrators keep the club ready?
@@ -32,7 +30,7 @@ Download the <a href="/files/cjforum/CF52-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **The last fifteen minutes**

@@ -9,8 +9,6 @@ Organise ride plans and workshop questions into a clear two-level forum.
 
 <VideoPlayer id="CF02" />
 
-<img src="/img/cjforum/videos/CF02.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Give the Saturday group a home.
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF02-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two different questions**

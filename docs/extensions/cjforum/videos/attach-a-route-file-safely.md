@@ -9,8 +9,6 @@ Separate attachment limits, upload permission and download permission for one ro
 
 <VideoPlayer id="CF13" />
 
-<img src="/img/cjforum/videos/CF13.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can the writer and the reader use the same route sheet?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF13-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A visible invitation**

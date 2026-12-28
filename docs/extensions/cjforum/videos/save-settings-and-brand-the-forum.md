@@ -9,8 +9,6 @@ Save a forum wordmark, check the public result and recognise which other setting
 
 <VideoPlayer id="CF29" />
 
-<img src="/img/cjforum/videos/CF29.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you reproduce the name in a separate session?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF29-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One tiny character**

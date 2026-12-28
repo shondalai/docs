@@ -9,8 +9,6 @@ Diagnose a missing sidebar by checking the page, individual blocks, available da
 
 <VideoPlayer id="CF31" />
 
-<img src="/img/cjforum/videos/CF31.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 How would you tell a missing block from a missing column?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF31-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A missing card**

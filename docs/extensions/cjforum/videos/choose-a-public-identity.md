@@ -9,8 +9,6 @@ Choose a public name and test what another member can see.
 
 <VideoPlayer id="CF18" />
 
-<img src="/img/cjforum/videos/CF18.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can another rider identify the right Mira?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF18-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Which Mira is this?**

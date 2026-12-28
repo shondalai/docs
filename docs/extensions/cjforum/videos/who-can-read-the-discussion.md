@@ -9,8 +9,6 @@ Distinguish access to a question from access to its replies.
 
 <VideoPlayer id="CF06" />
 
-<img src="/img/cjforum/videos/CF06.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can both readers see the question and answers?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF06-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Three checks for one link**

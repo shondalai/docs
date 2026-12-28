@@ -9,8 +9,6 @@ Check a rider's path from the narrow navigation menu to a complete, unsubmitted 
 
 <VideoPlayer id="CF33" />
 
-<img src="/img/cjforum/videos/CF33.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you reach the submission button at 360 pixels without losing the draft?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF33-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **The one thumb test**

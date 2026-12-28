@@ -9,8 +9,6 @@ Compare five layouts on the same category page and pick one for your readers.
 
 <VideoPlayer id="CF03" />
 
-<img src="/img/cjforum/videos/CF03.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Run the ten-second test.
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF03-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **The ten-second test**

@@ -9,8 +9,6 @@ Verify a generated summary against the source posts and its coverage.
 
 <VideoPlayer id="CF40" />
 
-<img src="/img/cjforum/videos/CF40.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Which post supports the meeting time?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF40-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two times in one answer**

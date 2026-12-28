@@ -9,8 +9,6 @@ Select the appropriate migration adapter and verify how it handles parent posts,
 
 <VideoPlayer id="CF49" />
 
-<img src="/img/cjforum/videos/CF49.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Where does your sample map actually come from after a trial?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF49-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Trust an open file**

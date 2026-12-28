@@ -9,8 +9,6 @@ Separate the right to browse the directory from the rules that decide who appear
 
 <VideoPlayer id="CF20" />
 
-<img src="/img/cjforum/videos/CF20.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can Arun find the right rider?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF20-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Where is Mira?**

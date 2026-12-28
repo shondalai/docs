@@ -9,8 +9,6 @@ Preview a theme, edit a duplicate and check which typography and colour choices 
 
 <VideoPlayer id="CF30" />
 
-<img src="/img/cjforum/videos/CF30.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can riders still read a long question and recognise the main button?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF30-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A club colour test**

@@ -9,8 +9,6 @@ Build a post-count rank and distinguish promotion from a manual assignment.
 
 <VideoPlayer id="CF21" />
 
-<img src="/img/cjforum/videos/CF21.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a single reply cross your threshold?
@@ -32,7 +30,7 @@ Download the <a href="/files/cjforum/CF21-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One more reply**

@@ -9,8 +9,6 @@ Assign a moderator to the intended categories and test the actual actions availa
 
 <VideoPlayer id="CF23" />
 
-<img src="/img/cjforum/videos/CF23.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Does an assignment cover only your intended categories?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF23-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One workshop moderator**

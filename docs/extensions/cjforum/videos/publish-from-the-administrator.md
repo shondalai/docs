@@ -9,8 +9,6 @@ Prepare an administrator topic and choose the right publication state for it.
 
 <VideoPlayer id="CF12" />
 
-<img src="/img/cjforum/videos/CF12.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can the ride leader review an unpublished announcement?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF12-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two buttons, one decision**

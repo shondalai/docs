@@ -9,8 +9,6 @@ Trace one real forum action to a visible result, then identify which additional 
 
 <VideoPlayer id="CF51" />
 
-<img src="/img/cjforum/videos/CF51.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you document a member action through to a provider’s result?
@@ -32,7 +30,7 @@ Download the <a href="/files/cjforum/CF51-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **What does the badge prove?**

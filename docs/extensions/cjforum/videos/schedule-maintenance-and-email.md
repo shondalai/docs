@@ -9,8 +9,6 @@ Separate forum maintenance from email processing and verify what a completed tas
 
 <VideoPlayer id="CF38" />
 
-<img src="/img/cjforum/videos/CF38.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you account for one test message and the records affected by a maintenance run?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF38-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Read beyond the date**

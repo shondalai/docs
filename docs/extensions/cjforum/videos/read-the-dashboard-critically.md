@@ -9,8 +9,6 @@ Check a dashboard number against its source list before reporting it.
 
 <VideoPlayer id="CF09" />
 
-<img src="/img/cjforum/videos/CF09.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you verify a dashboard total independently?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF09-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Is zero enough?**

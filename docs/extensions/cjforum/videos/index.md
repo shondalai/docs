@@ -11,4 +11,6 @@ The **52 lessons** use CjForum 6.7.0 on Joomla 6. Start with the first question 
 
 Use a separate practice site with fictional accounts. The AI lessons cover optional features that can use credits. For migration exercises, work on a copy and verify that you can restore it.
 
+[Follow the course in Shondalai Academy](https://shondalai.com/academy/build-a-joomla-forum-with-cjforum) to track your progress.
+
 <VideoCourse course="cjforum" />

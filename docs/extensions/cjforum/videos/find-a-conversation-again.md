@@ -9,8 +9,6 @@ Choose an appropriate discussion list and explain the limits of Unanswered.
 
 <VideoPlayer id="CF10" />
 
-<img src="/img/cjforum/videos/CF10.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 How many routes can you take to one discussion?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF10-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Where did the question go?**

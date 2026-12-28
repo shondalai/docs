@@ -9,8 +9,6 @@ Prepare a route article that references an existing forum topic and test the emb
 
 <VideoPlayer id="CF36" />
 
-<img src="/img/cjforum/videos/CF36.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a guest and member both find the same answer from a route article?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF36-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One place for changes**

@@ -9,8 +9,6 @@ Check the candidate category and tag rules before applying a suggestion to a new
 
 <VideoPlayer id="CF44" />
 
-<img src="/img/cjforum/videos/CF44.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Where would you ask for a spanner?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF44-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Where should this go?**

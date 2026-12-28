@@ -9,8 +9,6 @@ Distinguish a semantic addition from a keyword hit and a cached result.
 
 <VideoPlayer id="CF42" />
 
-<img src="/img/cjforum/videos/CF42.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Which result came from meaning?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF42-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Three words, two outcomes**

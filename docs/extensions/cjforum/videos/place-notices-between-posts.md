@@ -9,8 +9,6 @@ Place a Joomla notice relative to visible posts and test its position when the o
 
 <VideoPlayer id="CF35" />
 
-<img src="/img/cjforum/videos/CF35.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you keep one notice below the first visible reply as the page changes?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF35-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Follow the reminder**

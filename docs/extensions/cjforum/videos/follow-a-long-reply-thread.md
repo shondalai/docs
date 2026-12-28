@@ -9,8 +9,6 @@ Predict the reply page, jump to the selected answer and quote the correct messag
 
 <VideoPlayer id="CF14" />
 
-<img src="/img/cjforum/videos/CF14.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you find a reply across a page boundary?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF14-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Which page is the answer on?**

@@ -9,8 +9,6 @@ Review a real proofreading suggestion while preserving the two times and the ori
 
 <VideoPlayer id="CF43" />
 
-<img src="/img/cjforum/videos/CF43.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Would you accept this rewrite?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF43-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One word to fix**

@@ -9,8 +9,6 @@ Choose one of the four forum modules and limit it to the intended page and audie
 
 <VideoPlayer id="CF34" />
 
-<img src="/img/cjforum/videos/CF34.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you restrict the respondents list to signed-in members visiting Home?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF34-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A homepage for helpers**

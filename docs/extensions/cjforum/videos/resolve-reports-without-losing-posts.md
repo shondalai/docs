@@ -9,8 +9,6 @@ Distinguish resolving a report from publishing a reply.
 
 <VideoPlayer id="CF24" />
 
-<img src="/img/cjforum/videos/CF24.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you resolve a report without changing publication?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF24-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two meanings of approve**

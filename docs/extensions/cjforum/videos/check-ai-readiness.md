@@ -9,8 +9,6 @@ Diagnose an absent AI control by checking the actual connection, switches and vi
 
 <VideoPlayer id="CF39" />
 
-<img src="/img/cjforum/videos/CF39.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Which check explains the missing control?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF39-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One missing button**

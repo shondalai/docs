@@ -9,8 +9,6 @@ Compare topic, category and reply results across two sessions and design a priva
 
 <VideoPlayer id="CF15" />
 
-<img src="/img/cjforum/videos/CF15.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Does search reveal anything a signed-out reader should miss?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF15-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Remember one word**

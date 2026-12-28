@@ -9,8 +9,6 @@ Trace a profile link and an avatar independently across accounts.
 
 <VideoPlayer id="CF19" />
 
-<img src="/img/cjforum/videos/CF19.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Where does the picture come from?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF19-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two clues on one card**

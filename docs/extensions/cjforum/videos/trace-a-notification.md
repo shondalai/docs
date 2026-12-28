@@ -9,8 +9,6 @@ Trace a reply from subscription through channel preferences to a visible notific
 
 <VideoPlayer id="CF17" />
 
-<img src="/img/cjforum/videos/CF17.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you trace one new notification to its source?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF17-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Was it sent twice?**

@@ -9,8 +9,6 @@ Write a specific title, select the right category and verify a published questio
 
 <VideoPlayer id="CF11" />
 
-<img src="/img/cjforum/videos/CF11.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a second reader tell what you need from the title?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF11-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Would you open this?**

@@ -9,8 +9,6 @@ Prepare a Joomla menu item and test its destination as two readers.
 
 <VideoPlayer id="CF05" />
 
-<img src="/img/cjforum/videos/CF05.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a visitor reach Sunday rides from the homepage?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF05-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A link people can find**

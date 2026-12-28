@@ -9,8 +9,6 @@ Follow a distinctive word from a published reply through Joomla Smart Search and
 
 <VideoPlayer id="CF37" />
 
-<img src="/img/cjforum/videos/CF37.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a guest locate the public ride by a reply word without discovering a restricted ride?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF37-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Search for a clue**

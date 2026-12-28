@@ -9,8 +9,6 @@ Design a small, reversible migration rehearsal with known source counts, author 
 
 <VideoPlayer id="CF48" />
 
-<img src="/img/cjforum/videos/CF48.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you account for one complete sample thread on an isolated clone?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF48-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Count before you connect**

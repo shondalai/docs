@@ -9,8 +9,6 @@ Separate login restrictions, profile cleanup and a Joomla privacy request on a d
 
 <VideoPlayer id="CF27" />
 
-<img src="/img/cjforum/videos/CF27.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 How would you prove that login and post retention are independent?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF27-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One click, two places**

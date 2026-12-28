@@ -9,8 +9,6 @@ Review a French Topic Reply template and protect the variables that populate eac
 
 <VideoPlayer id="CF47" />
 
-<img src="/img/cjforum/videos/CF47.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Will the translated link still work?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF47-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One message in French**

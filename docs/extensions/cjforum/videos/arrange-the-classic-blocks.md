@@ -9,8 +9,6 @@ Move a Classic dashboard block and audit the layout controls that members depend
 
 <VideoPlayer id="CF32" />
 
-<img src="/img/cjforum/videos/CF32.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you rearrange a dashboard without losing reply or submission controls?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF32-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Where did Reply go?**

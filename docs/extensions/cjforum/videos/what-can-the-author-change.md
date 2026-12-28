@@ -9,8 +9,6 @@ Compare editing your own words with moving, publishing and deleting content.
 
 <VideoPlayer id="CF08" />
 
-<img src="/img/cjforum/videos/CF08.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can two authors correct only their own posts?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF08-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Who owns the answer?**

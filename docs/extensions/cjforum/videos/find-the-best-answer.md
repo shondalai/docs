@@ -9,8 +9,6 @@ Ask a clear question, mark a useful reply and check what the next rider sees.
 
 <VideoPlayer id="CF01" />
 
-<img src="/img/cjforum/videos/CF01.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can a late rider find the gate and the time?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF01-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **The wrong meeting point**

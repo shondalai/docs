@@ -9,8 +9,6 @@ Distinguish starting a topic from answering one and recognise a locked discussio
 
 <VideoPlayer id="CF07" />
 
-<img src="/img/cjforum/videos/CF07.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can one member reply without starting a topic?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF07-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Two ways to post**

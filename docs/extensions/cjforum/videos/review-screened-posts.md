@@ -9,8 +9,6 @@ Distinguish an AI verdict from the actual publication state of a reply.
 
 <VideoPlayer id="CF45" />
 
-<img src="/img/cjforum/videos/CF45.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 What changed the reply’s visibility?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF45-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A surprising score**

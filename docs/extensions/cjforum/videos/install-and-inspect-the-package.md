@@ -9,8 +9,6 @@ Identify the complete installer, then distinguish installation, activation and p
 
 <VideoPlayer id="CF04" />
 
-<img src="/img/cjforum/videos/CF04.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 What did your installation register?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF04-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **Pick the right archive**

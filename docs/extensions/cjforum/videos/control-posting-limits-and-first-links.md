@@ -9,8 +9,6 @@ Distinguish a rejected save from a held link and predict a daily limit at midnig
 
 <VideoPlayer id="CF26" />
 
-<img src="/img/cjforum/videos/CF26.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you predict Mira's third save under both windows?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF26-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **The midnight puzzle**

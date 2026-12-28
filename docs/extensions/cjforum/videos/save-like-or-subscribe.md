@@ -9,8 +9,6 @@ Distinguish a saved topic, a reaction and three levels of subscription.
 
 <VideoPlayer id="CF16" />
 
-<img src="/img/cjforum/videos/CF16.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 What would you follow for new discussions in just one category?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF16-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **What does the heart do?**

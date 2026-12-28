@@ -9,8 +9,6 @@ Trace a member action through separate activity, points and badge settings.
 
 <VideoPlayer id="CF22" />
 
-<img src="/img/cjforum/videos/CF22.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can you trace one reward to the right person?
@@ -33,7 +31,7 @@ Download the <a href="/files/cjforum/CF22-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **One like, three questions**

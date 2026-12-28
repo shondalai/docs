@@ -9,8 +9,6 @@ Choose the right controls for a visible announcement, a closed discussion or hid
 
 <VideoPlayer id="CF25" />
 
-<img src="/img/cjforum/videos/CF25.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Can riders read the detour without replying?
@@ -31,7 +29,7 @@ Download the <a href="/files/cjforum/CF25-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A last-minute detour**

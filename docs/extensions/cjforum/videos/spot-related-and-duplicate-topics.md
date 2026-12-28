@@ -9,8 +9,6 @@ Trace a duplicate suggestion from the index to an existing discussion.
 
 <VideoPlayer id="CF41" />
 
-<img src="/img/cjforum/videos/CF41.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Is another topic needed?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF41-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A question asked twice**

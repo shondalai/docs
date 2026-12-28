@@ -9,8 +9,6 @@ Inspect a stored digest, trace its topic and choose where to display the recap.
 
 <VideoPlayer id="CF46" />
 
-<img src="/img/cjforum/videos/CF46.jpg" width="1280" height="720" alt="" />
-
 ## Practise on a test site
 
 Which links can a guest open?
@@ -30,7 +28,7 @@ Download the <a href="/files/cjforum/CF46-practice.zip" download>practice pack (
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **A quiet week**
