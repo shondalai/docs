@@ -6,6 +6,8 @@ sidebar_label: AI and credits
 
 There are two separate integration jobs: calling an AI service from a store, and selling usage credits for an AI platform. EasyCommerce includes examples of both. Choose the appropriate starting point before copying a plugin.
 
+<WatchVideo items="ECS1/1" />
+
 | Integration | Responsibility | Reference implementation |
 | --- | --- | --- |
 | EasyCommerce AI features | Generate drafts, summaries and answers using the store's connected AI account | `easycommerce/com_easycommerce/admin/src/Service/AI/` |

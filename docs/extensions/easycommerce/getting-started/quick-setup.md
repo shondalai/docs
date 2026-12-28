@@ -7,6 +7,8 @@ sidebar_position: 2
 
 Get a fresh EasyCommerce install ready to accept orders.
 
+<WatchVideo items="EC01" />
+
 ## Step 1: Configure Store Basics
 
 Open **Components -> EasyCommerce -> Settings -> General**.

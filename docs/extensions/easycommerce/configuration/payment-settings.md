@@ -6,6 +6,8 @@ Configure payment methods and gateways for your store.
 
 ---
 
+<WatchVideo items="EC06/2" />
+
 ## General Options
 
 | Setting | Description | Default |

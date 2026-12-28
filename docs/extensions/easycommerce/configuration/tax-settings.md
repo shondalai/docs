@@ -11,6 +11,8 @@ Configure tax calculation rules, classes, zones, and percentage rates. The tab i
 
 **Location:** Settings > Tax
 
+<WatchVideo items="EC05/3" />
+
 ## Options
 
 | Field | Description | Default |

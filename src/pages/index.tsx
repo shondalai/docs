@@ -53,6 +53,7 @@ function HomepageHeader() {
             <Link to="/community-quiz/videos">Community Quiz video course</Link>
             <Link to="/sociable/videos">Sociable video course</Link>
             <Link to="/community-surveys/videos">Community Surveys video course</Link>
+            <Link to="/easycommerce/videos">EasyCommerce video course</Link>
             <Link to="/general/frequently-asked-questions">Common questions</Link>
             <Link to="/sociable/sociable-sdk-developer-guide">Developer guides</Link>
           </nav>

@@ -9,6 +9,8 @@ sidebar_position: 2
 
 Complete guide to setting up PayPal payments and subscriptions for EasyCommerce. The plugin uses the PayPal Commerce Platform (Orders v2 + Subscriptions v1) and supports PayPal, PayPal Credit, Venmo, and card processing through PayPal.
 
+<WatchVideo items="EC06/3" />
+
 ## Prerequisites
 
 1. A PayPal Business account.

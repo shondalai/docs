@@ -9,6 +9,8 @@ description: Configure Joomla languages, multilingual products and categories, s
 
 EasyCommerce uses Joomla's languages to control which products customers discover, which interface labels they see, and the language retained for orders and their messages. Configure Joomla first, then assign languages to your catalogue and translate the text your customers will read.
 
+<WatchVideo items="EC12/3" />
+
 ## What the language settings mean
 
 | Setting | What it controls |

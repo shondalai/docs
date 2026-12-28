@@ -9,6 +9,8 @@ sidebar_position: 3
 
 Complete guide to setting up Stripe payments and subscriptions for EasyCommerce. The plugin uses Stripe Payment Intents for one-time payments and Stripe Subscriptions for recurring billing, with 3D Secure, Apple Pay, and Google Pay support.
 
+<WatchVideo items="EC06/4" />
+
 ## Prerequisites
 
 1. A Stripe account at [stripe.com](https://stripe.com).

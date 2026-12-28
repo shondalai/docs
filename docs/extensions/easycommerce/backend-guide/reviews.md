@@ -9,6 +9,8 @@ sidebar_position: 8
 
 Moderate product reviews and respond to customers.
 
+<WatchVideo items="EC08/3" />
+
 ## Review List
 
 ### Stat Cards

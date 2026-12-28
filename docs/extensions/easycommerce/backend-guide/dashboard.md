@@ -9,6 +9,8 @@ sidebar_position: 2
 
 The dashboard opens by default when you enter EasyCommerce. It shows period-over-period activity, operational alerts, top products, and recent orders. Long-range analytics live in [Reports](reports.md).
 
+<WatchVideo items="EC01/2 EC11/1" />
+
 ## Period Snapshot Cards
 
 Three cards summarize trailing activity against the matching prior window:

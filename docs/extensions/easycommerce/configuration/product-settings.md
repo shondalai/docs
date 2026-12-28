@@ -11,6 +11,8 @@ Configure catalog display, inventory rules, customer reviews, and default measur
 
 **Location:** Settings > Products
 
+<WatchVideo items="EC02/4 EC03/3" />
+
 ## Display
 
 | Field | Description | Default |

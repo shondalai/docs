@@ -11,6 +11,8 @@ Configure shipping availability, destination zones, and installed provider plugi
 
 **Location:** Settings > Shipping
 
+<WatchVideo items="EC05/1" />
+
 ## Options
 
 | Field | Description | Default |

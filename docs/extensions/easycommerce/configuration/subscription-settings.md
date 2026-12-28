@@ -11,6 +11,8 @@ Configure subscription numbering, customer self-service, renewal reminders, paym
 
 **Location:** Settings > Subscriptions
 
+<WatchVideo items="EC09/3" />
+
 ## Numbering
 
 | Field | Description | Default |

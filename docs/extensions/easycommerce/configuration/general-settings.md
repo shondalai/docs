@@ -11,6 +11,8 @@ Configure store identity, currency, checkout fields, and the email sender. The t
 
 **Location:** Settings > General
 
+<WatchVideo items="EC01/3" />
+
 ## Store Information
 
 | Field | Description |

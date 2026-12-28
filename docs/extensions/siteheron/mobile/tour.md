@@ -6,7 +6,7 @@ description: Try three sample sites, find the most urgent work across Joomla and
 
 The [SiteHeron dashboard](../overview.md) on a website manages that installation. The app brings the sites paired with **this phone** into one workspace. Each site decides what you can see and do.
 
-Get [SiteHeron on Google Play](https://play.google.com/store/apps/details?id=com.shondalai.siteheron). The steps here cover version 0.7.0, including iPhone where available.
+Get SiteHeron from the [App Store](https://apps.apple.com/app/siteheron/id6851019026) for iPhone or iPad, or from [Google Play](https://play.google.com/store/apps/details?id=com.shondalai.siteheron) for Android. This tour covers version 0.7.0.
 
 ## Try a maintenance task offline
 

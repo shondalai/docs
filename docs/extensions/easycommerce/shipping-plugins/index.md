@@ -9,6 +9,8 @@ sidebar_position: 1
 
 Shipping carrier plugins provide real-time shipping rates, label generation, and tracking for EasyCommerce orders. Each carrier is shipped as a separate Joomla plugin under the `easycommerce` plugin group.
 
+<WatchVideo items="EC05/5" />
+
 ## Available Plugins
 
 | Plugin | Carrier | API |
