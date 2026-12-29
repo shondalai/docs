@@ -1,6 +1,6 @@
 // Generated from the final Sociable classroom materials.
 import type {QuizVideo} from './community-quiz-videos';
-export const sociablePlaylist: string | null = null;
+export const sociablePlaylist: string | null = "https://www.youtube.com/playlist?list=PLJWXXq2qmfSk";
 export const sociableVideos: QuizVideo[] = [
   {
     "id": "SC01",
@@ -40,7 +40,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 295,
         "title": "Recap and practice"
       }
-    ]
+    ],
+    "youtube": "pjuQhVciAIo",
+    "published": "2026-12-29"
   },
   {
     "id": "SC02",
@@ -80,7 +82,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 213,
         "title": "Try a fresh visitor"
       }
-    ]
+    ],
+    "youtube": "mR50VOhE_D4",
+    "published": "2026-12-29"
   },
   {
     "id": "SC03",
@@ -120,7 +124,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 210,
         "title": "Your turn at the gallery"
       }
-    ]
+    ],
+    "youtube": "iEPd2SPsyeA",
+    "published": "2026-12-29"
   },
   {
     "id": "SC04",
@@ -160,7 +166,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 225,
         "title": "Run a handover test"
       }
-    ]
+    ],
+    "youtube": "SyREqk-un5E",
+    "published": "2026-12-29"
   },
   {
     "id": "SC05",
@@ -200,7 +208,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 231,
         "title": "Try a second entrance"
       }
-    ]
+    ],
+    "youtube": "-6VMjmSXfkk",
+    "published": "2026-12-29"
   },
   {
     "id": "SC06",
@@ -240,7 +250,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 221,
         "title": "Test a library club"
       }
-    ]
+    ],
+    "youtube": "NpRg64CjMB4",
+    "published": "2026-12-29"
   },
   {
     "id": "SC07",
@@ -280,7 +292,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 250,
         "title": "Build a workshop form"
       }
-    ]
+    ],
+    "youtube": "eWuUmEw2dJs",
+    "published": "2026-12-29"
   },
   {
     "id": "SC08",
@@ -320,7 +334,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 226,
         "title": "Your gallery test"
       }
-    ]
+    ],
+    "youtube": "Sh2QxoImy80",
+    "published": "2026-12-29"
   },
   {
     "id": "SC09",
@@ -360,7 +376,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 221,
         "title": "What does unblocking restore?"
       }
-    ]
+    ],
+    "youtube": "ZZWSGwKsHbc",
+    "published": "2026-12-29"
   },
   {
     "id": "SC10",
@@ -400,7 +418,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 210,
         "title": "Try a book exchange"
       }
-    ]
+    ],
+    "youtube": "5_D0jNhrn4k",
+    "published": "2026-12-29"
   },
   {
     "id": "SC11",
@@ -440,7 +460,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 229,
         "title": "Your gallery test"
       }
-    ]
+    ],
+    "youtube": "gPaDXkSZqi0",
+    "published": "2026-12-29"
   },
   {
     "id": "SC12",
@@ -480,7 +502,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 237,
         "title": "Try a choir rehearsal"
       }
-    ]
+    ],
+    "youtube": "mbtvNmDnF6s",
+    "published": "2026-12-29"
   },
   {
     "id": "SC13",
@@ -520,7 +544,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 229,
         "title": "Staff a film club"
       }
-    ]
+    ],
+    "youtube": "h_LSeGiOZFU",
+    "published": "2026-12-29"
   },
   {
     "id": "SC14",
@@ -560,7 +586,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 238,
         "title": "Run a drawing workshop"
       }
-    ]
+    ],
+    "youtube": "Wlzfs3fEAZo",
+    "published": "2026-12-29"
   },
   {
     "id": "SC15",
@@ -600,7 +628,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 231,
         "title": "A costume loan"
       }
-    ]
+    ],
+    "youtube": "jY2NEL7HyNQ",
+    "published": "2026-12-29"
   },
   {
     "id": "SC16",
@@ -640,7 +670,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 234,
         "title": "Try a rehearsal change"
       }
-    ]
+    ],
+    "youtube": "5TGVkegoISo",
+    "published": "2026-12-29"
   },
   {
     "id": "SC17",
@@ -680,7 +712,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 228,
         "title": "Invite a practice reader"
       }
-    ]
+    ],
+    "youtube": "fId8DKb23b4",
+    "published": "2026-12-29"
   },
   {
     "id": "SC18",
@@ -720,7 +754,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 241,
         "title": "Rehearse a false alarm"
       }
-    ]
+    ],
+    "youtube": "k6Dtpq4Lwcg",
+    "published": "2026-12-29"
   },
   {
     "id": "SC19",
@@ -760,7 +796,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 223,
         "title": "Try a darkroom workshop"
       }
-    ]
+    ],
+    "youtube": "7rV1Q4-Q7FM",
+    "published": "2026-12-29"
   },
   {
     "id": "SC20",
@@ -800,7 +838,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 232,
         "title": "A new club challenge"
       }
-    ]
+    ],
+    "youtube": "z1AFFSFWrFo",
+    "published": "2026-12-29"
   },
   {
     "id": "SC21",
@@ -840,7 +880,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 211,
         "title": "Try a different rule"
       }
-    ]
+    ],
+    "youtube": "zBRzI1z-Wq0",
+    "published": "2026-12-29"
   },
   {
     "id": "SC22",
@@ -880,7 +922,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 230,
         "title": "A new assignment"
       }
-    ]
+    ],
+    "youtube": "byRpMTfHKv0",
+    "published": "2026-12-29"
   },
   {
     "id": "SC23",
@@ -920,7 +964,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 216,
         "title": "Design for an evening class"
       }
-    ]
+    ],
+    "youtube": "tY-kNpQQO3w",
+    "published": "2026-12-29"
   },
   {
     "id": "SC24",
@@ -960,7 +1006,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 229,
         "title": "A second doorway"
       }
-    ]
+    ],
+    "youtube": "fn1yc20v-Pk",
+    "published": "2026-12-29"
   },
   {
     "id": "SC25",
@@ -1000,7 +1048,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 233,
         "title": "A weekly catch-up"
       }
-    ]
+    ],
+    "youtube": "pmAB8J_6hu0",
+    "published": "2026-12-29"
   },
   {
     "id": "SC26",
@@ -1040,7 +1090,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 215,
         "title": "Try a lost property board"
       }
-    ]
+    ],
+    "youtube": "T9gB2fJEyNg",
+    "published": "2026-12-29"
   },
   {
     "id": "SC27",
@@ -1080,7 +1132,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 223,
         "title": "Try a library notice"
       }
-    ]
+    ],
+    "youtube": "0K5SCEGlvEM",
+    "published": "2026-12-29"
   },
   {
     "id": "SC28",
@@ -1120,7 +1174,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 215,
         "title": "Run a reading circle"
       }
-    ]
+    ],
+    "youtube": "k30B6BFXbac",
+    "published": "2026-12-29"
   },
   {
     "id": "SC29",
@@ -1160,7 +1216,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 240,
         "title": "Withdraw a choice"
       }
-    ]
+    ],
+    "youtube": "kYZuVT6A6wQ",
+    "published": "2026-12-29"
   },
   {
     "id": "SC30",
@@ -1200,7 +1258,9 @@ export const sociableVideos: QuizVideo[] = [
         "start": 237,
         "title": "Restore an exhibition site"
       }
-    ]
+    ],
+    "youtube": "wPZLxeNyZLc",
+    "published": "2026-12-29"
   },
   {
     "id": "SC31",
@@ -1240,6 +1300,8 @@ export const sociableVideos: QuizVideo[] = [
         "start": 226,
         "title": "Hand the club to someone else"
       }
-    ]
+    ],
+    "youtube": "ItVo8rCZYAE",
+    "published": "2026-12-29"
   }
 ];

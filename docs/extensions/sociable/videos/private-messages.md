@@ -22,7 +22,7 @@ Download the <a href="/files/sociable/SC15-practice.zip" download>practice pack 
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **00:00 · A missing tripod request**

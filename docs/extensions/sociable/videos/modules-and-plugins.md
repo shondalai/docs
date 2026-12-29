@@ -22,7 +22,7 @@ Download the <a href="/files/sociable/SC24-practice.zip" download>practice pack 
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **00:00 · The visitor who never joined**

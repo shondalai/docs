@@ -24,7 +24,7 @@ Download the <a href="/files/sociable/SC20-practice.zip" download>practice pack 
 
 ## Transcript
 
-<details open>
+<details>
 <summary>Read the transcript</summary>
 
 **00:00 · One click, two balances**
