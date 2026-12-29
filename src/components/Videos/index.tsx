@@ -5,6 +5,7 @@ import {useLocation} from '@docusaurus/router';
 import useBaseUrl, {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import Heading from '@theme/Heading';
 import {coursePlaylist, videos, type Video} from '@site/src/data/vidyalms-videos';
+import {cjForumPlaylist, cjForumVideos} from '@site/src/data/cjforum-videos';
 import {quizPlaylist, quizVideos, type QuizVideo} from '@site/src/data/community-quiz-videos';
 import {sociablePlaylist, sociableVideos} from '@site/src/data/sociable-videos';
 import {surveyPlaylist, surveyVideos} from '@site/src/data/community-surveys-videos';
@@ -17,6 +18,7 @@ const SITE = 'https://docs.shondalai.com';
 const publicVideos = videos.filter((video) => video.youtube);
 type Lesson = Video | QuizVideo;
 const courses = {
+  cjforum: {videos: cjForumVideos, playlist: cjForumPlaylist},
   'community-quiz': {videos: quizVideos, playlist: quizPlaylist},
   sociable: {videos: sociableVideos, playlist: sociablePlaylist},
   'community-surveys': {videos: surveyVideos, playlist: surveyPlaylist},
@@ -47,6 +49,7 @@ function directory(id: string): string {
   if (id.startsWith('EC')) return 'easycommerce';
   if (id.startsWith('SC')) return 'sociable';
   if (id.startsWith('CS')) return 'community-surveys';
+  if (id.startsWith('CF')) return 'cjforum';
   return id.startsWith('CQ') ? 'community-quiz' : 'vidyalms';
 }
 

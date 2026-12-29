@@ -9,6 +9,8 @@ sidebar_position: 4
 
 Learn how to integrate CjForum Activity Stream into your Joomla extension to push activities, manage likes and comments, and display activity feeds.
 
+<WatchVideo items="CF22/2 CF51/2" />
+
 ## Prerequisites
 
 - CjForum 6.0+ installed

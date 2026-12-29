@@ -50,6 +50,7 @@ function HomepageHeader() {
           <nav className={styles.quickLinks} aria-label="Quick documentation links">
             <Link to="#products">All products</Link>
             <Link to="/vidyalms/videos">VidyaLMS video course</Link>
+            <Link to="/cjforum/videos">CjForum video course</Link>
             <Link to="/community-quiz/videos">Community Quiz video course</Link>
             <Link to="/sociable/videos">Sociable video course</Link>
             <Link to="/community-surveys/videos">Community Surveys video course</Link>

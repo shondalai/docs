@@ -9,6 +9,8 @@ CjForum provides named Joomla module positions for placing banners and other adm
 
 Joomla renders these modules on the server. CjForum then loads the rendered markup into the React page, so you do not need to place PHP or a Joomla module tag in a topic.
 
+<WatchVideo items="CF34/2 CF35/2" />
+
 ## Categories/forums positions
 
 | Position | Location |

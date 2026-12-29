@@ -5,6 +5,10 @@ sidebar_label: Migrating From Kunena
 sidebar_position: 9
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF48/1 CF49/2 CF50/3" />
+
 You can migrate categories, topics, user profiles including forum signatures, user avatars, thank you flags. Follow below steps:
 
 Alert! Please make a backup of your database before proceeding further.

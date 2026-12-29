@@ -5,6 +5,10 @@ sidebar_label: Configuring user ranks
 sidebar_position: 18
 ---
 
+The course examples use CjForum 6.7.0 and Joomla 6. Some instructions below describe older versions.
+
+<WatchVideo items="CF21/1" />
+
 CjForum has built-in ranks system to rank users based on their contribution. Ranking is an important part of community building as it will allow your users to contribute more to achieve new ranks over time.
 
 ## Types of Ranks

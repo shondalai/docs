@@ -9,6 +9,8 @@ sidebar_position: 3
 
 Learn how to integrate CjForum Points System into your Joomla extension to award points, create leaderboards, and track user achievements.
 
+<WatchVideo items="CF21/2 CF22/3" />
+
 ## Prerequisites
 
 - CjForum 6.0+ installed
