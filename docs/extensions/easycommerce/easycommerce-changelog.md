@@ -6,6 +6,19 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.7.1] - 2026-12-31
+
+### 🚀 Added
+- Email the shop when PayPal or Stripe takes a payment that belongs to no subscription
+- Tell customers before a subscription renews, after each payment and when access ends
+- Ship the extra payment gateways in the package for manual installation
+- Load the dashboard and the shop from one shared Vite server during development
+- Simplify subscription statuses and let admins choose when cancellations take effect
+
+### 🐛 Fixed
+- Keep automatic renewal off for customers who turned it off in WooCommerce
+- Keep every order and its invoice when several orders arrive at the same moment
+
 ## [1.7.0] - 2026-12-26
 
 ### ⚠️ Read this before you update
