@@ -6,6 +6,16 @@ sidebar_position: 100
 
 All notable changes to EasyCommerce will be documented in this file.
 
+## [1.7.2] - 2026-12-31
+
+### 🚀 Added
+- Add commands to check and publish a missing downloads entry
+- Remind customers a second time shortly before a renewal
+
+### 🐛 Fixed
+- Keep trying when PayPal or Stripe does not confirm a cancellation
+- Show five renewal notes as sentences and not as technical names
+
 ## [1.7.1] - 2026-12-31
 
 ### 🚀 Added
