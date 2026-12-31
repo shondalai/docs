@@ -9,6 +9,8 @@ sidebar_position: 3
 
 Sociable provides a powerful profile assignment system that automatically assigns the appropriate profile type to users during registration. This feature is essential when your community has different user segments (e.g., Teachers/Students, Buyers/Sellers, Freelancers/Clients) that require different profile configurations.
 
+<WatchVideo items="SC06/5 SC07/5" />
+
 ## Overview
 
 The profile assignment system supports multiple assignment methods that work together with a priority-based resolution:

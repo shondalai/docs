@@ -9,6 +9,8 @@ sidebar_position: 6
 
 Badges are achievements that recognize user milestones and activities. The badge system in Sociable motivates engagement by rewarding users for reaching specific goals like posting content, gaining followers, or staying active.
 
+<WatchVideo items="SC22" />
+
 ## Badge Settings Configuration
 
 Configure badges in **Components → Sociable → Settings → Gamification**:

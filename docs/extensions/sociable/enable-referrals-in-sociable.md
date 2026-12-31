@@ -9,6 +9,8 @@ sidebar_position: 9
 
 Sociable includes a built-in referral system that allows users to invite others and earn points for successful referrals. Each user receives a unique referral code that can be shared.
 
+<WatchVideo items="SC19 SC20" />
+
 ## How Referrals Work
 
 1. **Referral Code Generation**: Each user receives a unique 8-character referral code when their profile is created

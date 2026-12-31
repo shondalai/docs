@@ -9,6 +9,8 @@ sidebar_position: 3
 
 Groups in Sociable allow users to create communities around shared interests, topics, or organizations. Members can discuss, share content, and organize events within groups.
 
+<WatchVideo items="SC12 SC13 SC14" />
+
 ## Group Types
 
 Sociable supports three group visibility types:

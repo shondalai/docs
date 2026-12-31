@@ -7,6 +7,7 @@ import Heading from '@theme/Heading';
 import {coursePlaylist, videos, type Video} from '@site/src/data/vidyalms-videos';
 import {cjForumPlaylist, cjForumVideos} from '@site/src/data/cjforum-videos';
 import {quizPlaylist, quizVideos, type QuizVideo} from '@site/src/data/community-quiz-videos';
+import {sociablePlaylist, sociableVideos} from '@site/src/data/sociable-videos';
 import {surveyPlaylist, surveyVideos} from '@site/src/data/community-surveys-videos';
 import {easyCommercePlaylist, easyCommerceVideos} from '@site/src/data/easycommerce-videos';
 
@@ -19,6 +20,7 @@ type Lesson = Video | QuizVideo;
 const courses = {
   cjforum: {videos: cjForumVideos, playlist: cjForumPlaylist},
   'community-quiz': {videos: quizVideos, playlist: quizPlaylist},
+  sociable: {videos: sociableVideos, playlist: sociablePlaylist},
   'community-surveys': {videos: surveyVideos, playlist: surveyPlaylist},
   easycommerce: {videos: easyCommerceVideos, playlist: easyCommercePlaylist},
 };
@@ -45,6 +47,7 @@ function kicker(video: Lesson): string {
 
 function directory(id: string): string {
   if (id.startsWith('EC')) return 'easycommerce';
+  if (id.startsWith('SC')) return 'sociable';
   if (id.startsWith('CS')) return 'community-surveys';
   if (id.startsWith('CF')) return 'cjforum';
   return id.startsWith('CQ') ? 'community-quiz' : 'vidyalms';

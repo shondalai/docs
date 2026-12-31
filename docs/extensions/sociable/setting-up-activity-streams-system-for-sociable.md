@@ -9,6 +9,8 @@ sidebar_position: 4
 
 The Activity Stream is the heart of Sociable - a dynamic feed where users can share posts, photos, videos, and interact with content from their connections. It supports reactions, comments, sharing, and sophisticated privacy controls.
 
+<WatchVideo items="SC01 SC10 SC18" />
+
 ## Activity Settings Configuration
 
 Configure activity settings in **Components → Sociable → Settings → Activities**:

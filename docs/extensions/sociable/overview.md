@@ -8,6 +8,10 @@ sidebar_label: Overview
 
 Sociable is a comprehensive social networking extension for Joomla 5+ that transforms your website into a full-featured social community platform.
 
+## Learn with the Framewalk photography club
+
+Work through the [Sociable video course](videos/index.md) or begin with [Who can see your post?](videos/who-can-see-your-post.md).
+
 ## Overview
 
 Sociable provides a modern, React-based frontend with a robust PHP API backend, enabling you to build engaging social experiences for your Joomla website. The component follows a single-page application (SPA) architecture for smooth user interactions while leveraging Joomla's security and user management features.

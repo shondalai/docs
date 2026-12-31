@@ -1,8 +1,21 @@
 import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 
+import {sociableVideos} from './src/data/sociable-videos';
+
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
     'overview',
+
+    {
+      type: 'category',
+      label: 'Video course',
+      link: {type: 'doc', id: 'videos/index'},
+      items: [...new Set(sociableVideos.map((video) => video.section))].map((section) => ({
+        type: 'category' as const,
+        label: section,
+        items: sociableVideos.filter((video) => video.section === section).map((video) => 'videos/' + video.slug),
+      })),
+    },
 
     {
       type: 'category',

@@ -8,6 +8,8 @@ sidebar_label: Media Handling
 
 Sociable provides a comprehensive media management system for handling user-uploaded images and videos. This guide covers upload settings, validation, compression, storage options, and the optional protected media access feature.
 
+<WatchVideo items="SC11 SC30/6" />
+
 ## Architecture Overview
 
 Media in Sociable follows a single source of truth architecture:

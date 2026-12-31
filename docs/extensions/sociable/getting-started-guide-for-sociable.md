@@ -9,6 +9,8 @@ sidebar_position: 1
 
 This guide walks you through installing and configuring Sociable on your Joomla website. Sociable transforms your site into a fully-featured social networking platform with user profiles, activity feeds, groups, messaging, and gamification features.
 
+<WatchVideo items="SC02 SC03 SC04" />
+
 ## Prerequisites
 
 Before installing Sociable, ensure you have:

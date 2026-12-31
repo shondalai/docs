@@ -9,6 +9,8 @@ sidebar_position: 7
 
 Sociable includes modules for displaying social content throughout your site and plugins for integrating with Joomla's core systems. This guide covers configuration options for each.
 
+<WatchVideo items="SC24 SC25" />
+
 ## Modules
 
 ### Activity Feed Module (mod_sociable_feed)
